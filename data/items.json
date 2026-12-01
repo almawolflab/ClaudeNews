@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-12-01",
   "items": [
+    {
+      "id": "2026-11-30-proyectos-beta-team",
+      "tipo": "novedad",
+      "empresas": ["transversal", "sagitaz"],
+      "titulo": "Los proyectos de Claude pasan a beta en los planes Team y Enterprise",
+      "resumen": "Cada proyecto nuevo tiene un chat principal que reparte el trabajo en hilos paralelos. Un propietario lo activa en Organization settings; en Team se activa por defecto el 9 de diciembre salvo que elija «Keep disabled», y en Enterprise sigue desactivado. Los proyectos anteriores pasan a «classic projects».",
+      "fecha": "2026-11-30",
+      "fuente": {
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+        "nombre": "Claude · Product updates",
+        "oficial": true
+      },
+      "tags": ["proyectos", "teams", "administracion"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-01",
+        "notas": "Por qué encaja: transversal, el plan Teams del grupo recibe la nueva versión de proyectos y el 9 de diciembre se activa por defecto. Sagitaz, afecta a cómo se organizan y comparten proyectos en equipos de consultoría."
+      }
+    },
     {
       "id": "2026-11-24-skills-sobre-mcp",
       "tipo": "novedad",
