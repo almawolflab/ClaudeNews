@@ -1,6 +1,19 @@
 {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "items": [
+    {
+      "id": "2026-12-01-claude-apple-watch",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Claude para Apple Watch: conversaciones de voz desde el reloj",
+      "resumen": "Las notas de versión de Claude indican que ya se pueden mantener conversaciones de voz con Claude desde Apple Watch. Está disponible en todos los planes y viene desactivado por defecto en Enterprise.",
+      "fecha": "2026-12-01",
+      "fuente": { "url": "https://support.claude.com/en/articles/12138966-release-notes", "nombre": "Claude · Release notes", "oficial": true },
+      "tags": ["apps", "voz"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": { "juez": "juez-llm-v1", "fecha": "2026-12-02", "notas": "Por qué encaja: transversal, función de las apps de Claude disponible en todos los planes, también en Team." }
+    },
     {
       "id": "2026-11-24-skills-sobre-mcp",
       "tipo": "novedad",

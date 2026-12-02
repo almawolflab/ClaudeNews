@@ -39,6 +39,22 @@
   },
   "ediciones": [
     {
+      "id": "2026-12",
+      "numero": 2,
+      "periodo": "Diciembre 2026",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-31",
+      "publicado": "2026-12-02",
+      "responsable": "AlmaWolf Lab",
+      "proxima": null,
+      "hero": {
+        "antetitulo": "Novedades de Claude",
+        "titulo": "Lo nuevo de Claude,",
+        "tituloDestacado": "aplicado a AlmaWolf",
+        "intro": "Resumen de las últimas novedades de Claude y lo que significan para nuestros equipos, proyectos y clientes."
+      }
+    },
+    {
       "id": "2026-11",
       "numero": 1,
       "periodo": "Noviembre 2026",
