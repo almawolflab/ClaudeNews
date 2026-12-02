@@ -99,7 +99,7 @@ Si hoy es lunes y la edición actual tiene menos de 3 ítems `tipo: "caso"`:
 
 ## 7 · Ediciones
 
-Para cada ítem aprobado, comprueba que su `fecha` cae en alguna edición de `data/editions.json`. Si no:
+Para cada ítem aprobado, comprueba que su `fecha` cae en alguna edición de `data/editions.json`. **La edición la decide la fecha del ítem, no la fecha de hoy**: un 1 de diciembre con una novedad del 30 de noviembre no se crea diciembre. Nunca crees una edición sin al menos un ítem dentro (`validate.js` da error). Si la fecha no cae en ninguna:
 
 - Añade la edición de ese mes **al principio** de `ediciones`: `id` `AAAA-MM`, `numero` = mayor + 1, `periodo` (p. ej. "Diciembre 2026"), `desde` = día 1, `hasta` = último día del mes, `publicado` = hoy, `responsable` = "AlmaWolf Lab", `proxima` = `null`, `hero` copiado de la edición anterior cambiando nada más que lo imprescindible.
 
