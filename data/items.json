@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-04",
   "items": [
+    {
+      "id": "2026-12-04-tutorial-elegir-modelo",
+      "tipo": "docs",
+      "empresas": ["transversal"],
+      "titulo": "Tutorial de Claude Academy: cómo elegir un modelo de Claude para el trabajo",
+      "resumen": "Tutorial de 7 minutos que explica cuándo usar Fable, Opus, Sonnet o Haiku, cómo ajustar modelo y nivel de esfuerzo y cómo influyen en el consumo de uso y el coste por tarea.",
+      "fecha": "2026-12-04",
+      "fuente": { "url": "https://academy.claude.com/tutorials/choosing-a-claude-model-for-work", "nombre": "Claude Academy", "oficial": true },
+      "formato": "enlace",
+      "tags": ["formacion", "modelos"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-04",
+        "notas": "Por qué encaja: transversal, orienta el uso diario de Claude en el plan Teams."
+      }
+    },
+    {
+      "id": "2026-12-02-control-apps-moviles",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Los propietarios de Team y Enterprise pueden restringir o bloquear el acceso desde las apps móviles de Claude",
+      "resumen": "Los propietarios de planes Team y Enterprise pueden limitar o bloquear el acceso de su organización a Claude desde las apps móviles.",
+      "fecha": "2026-12-02",
+      "fuente": { "url": "https://claude.com/changelog", "nombre": "Claude · Release notes", "oficial": true },
+      "tags": ["administracion", "teams", "seguridad"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-04",
+        "notas": "Por qué encaja: transversal, es un control de administración del plan Teams que usa todo el grupo."
+      }
+    },
+    {
+      "id": "2026-12-02-etiquetas-sensibilidad-purview",
+      "tipo": "novedad",
+      "empresas": ["transversal", "finanzas"],
+      "titulo": "Bloqueo de archivos y correos por etiqueta de sensibilidad de Microsoft Purview, ya disponible",
+      "resumen": "Claude no leerá contenido con las etiquetas de Microsoft Purview que la organización bloquee, tanto en el conector de Microsoft 365 como en Claude para Word, Excel, PowerPoint y Outlook, en la medida de lo posible («best effort»).",
+      "fecha": "2026-12-02",
+      "fuente": { "url": "https://claude.com/changelog", "nombre": "Claude · Release notes", "oficial": true },
+      "tags": ["seguridad", "microsoft-365", "ofimatica"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-04",
+        "notas": "Por qué encaja: transversal, control de seguridad para organizaciones que conectan Microsoft 365. Finanzas, afecta a Claude en Excel y Word."
+      }
+    },
+    {
+      "id": "2026-12-01-auto-connect-ga",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Claude auto-connect, ya disponible para todos",
+      "resumen": "Cuando un administrador activa auto-connect, los miembros con una cuenta que coincida se conectan a las apps compatibles en el primer uso, sin pantalla de inicio de sesión.",
+      "fecha": "2026-12-01",
+      "fuente": { "url": "https://claude.com/changelog", "nombre": "Claude · Release notes", "oficial": true },
+      "tags": ["administracion", "conectores", "teams"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-04",
+        "notas": "Por qué encaja: transversal, ajuste de administración que simplifica conectar apps en el plan Teams."
+      }
+    },
     {
       "id": "2026-11-30-proyectos-beta-team",
       "tipo": "novedad",
