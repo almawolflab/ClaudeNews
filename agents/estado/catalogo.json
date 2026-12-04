@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-04",
   "academy": {
     "cursos": [
       "https://academy.claude.com/courses/ai-capabilities-and-limitations",
@@ -38,8 +38,8 @@
       "https://academy.claude.com/tutorials/build-custom-artifacts-with-claude",
       "https://academy.claude.com/tutorials/building-a-powerpoint-with-claude",
       "https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you",
+      "https://academy.claude.com/tutorials/choosing-a-claude-model-for-work",
       "https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat",
-      "https://academy.claude.com/tutorials/choosing-the-right-claude-model",
       "https://academy.claude.com/tutorials/configuration-and-multi-file-skills",
       "https://academy.claude.com/tutorials/creating-your-first-skill",
       "https://academy.claude.com/tutorials/customize-claude-cowork",
@@ -74,7 +74,6 @@
       "https://academy.claude.com/tutorials/what-happens-when-you-talk-to-ai",
       "https://academy.claude.com/tutorials/what-is-claude-managed-agents",
       "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models",
-      "https://academy.claude.com/tutorials/write-a-prompt-your-app-can-ship",
       "https://academy.claude.com/tutorials/writing-an-ai-diligence-statement"
     ]
   }
