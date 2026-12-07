@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-07",
   "items": [
+    {
+      "id": "2026-12-09-webinar-agentes-finanzas-rogo",
+      "tipo": "docs",
+      "empresas": ["finanzas"],
+      "titulo": "Webinar: agentes de larga duración para finanzas con Rogo y Claude",
+      "resumen": "Webinar el 9 de diciembre de 2026, de 9:00 a 10:00 (hora del Pacífico), con Nathan Wu (Anthropic) y Strib Walker (Rogo). Explica cómo construir agentes de larga duración basados en eventos (disparadores, estado, herramientas e intervención humana) y cómo Rogo los usa en flujos financieros. Requiere registro; los datos se comparten con Rogo.",
+      "fecha": "2026-12-09",
+      "fuente": { "url": "https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude", "nombre": "Claude · Webinars", "oficial": true },
+      "formato": "enlace",
+      "tags": ["formacion", "agentes", "finanzas"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-07",
+        "notas": "Por qué encaja: finanzas, agentes de Claude para flujos financieros en un webinar oficial."
+      }
+    },
     {
       "id": "2026-12-04-tutorial-elegir-modelo",
       "tipo": "docs",
