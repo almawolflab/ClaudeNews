@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "items": [
     {
       "id": "2026-12-09-webinar-agentes-finanzas-rogo",
@@ -17,6 +17,41 @@
         "juez": "juez-llm-v1",
         "fecha": "2026-12-07",
         "notas": "Por qué encaja: finanzas, agentes de Claude para flujos financieros en un webinar oficial."
+      }
+    },
+    {
+      "id": "2026-12-07-claude-tag-github-solo-lectura",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Claude Tag admite acceso de solo lectura a GitHub en Team y Enterprise",
+      "resumen": "Los administradores de los planes Team y Enterprise pueden permitir que las personas de Slack consulten a Claude sobre un repositorio de GitHub sin que Claude pueda modificarlo: se activa en la configuración de la organización, sección Claude Tag. Claude no puede subir cambios ni abrir pull requests salvo que otra concesión de acceso lo permita.",
+      "fecha": "2026-12-07",
+      "fuente": { "url": "https://claude.com/changelog/claude-tag-read-only-github-access", "nombre": "Claude · Changelog", "oficial": true },
+      "tags": ["claude-tag", "administracion"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-08",
+        "notas": "Por qué encaja: transversal, es una función de administración del plan Teams."
+      }
+    },
+    {
+      "id": "2026-12-07-guia-agentes-de-idea-a-produccion",
+      "tipo": "docs",
+      "empresas": ["transversal", "sagitaz"],
+      "titulo": "Guía de Anthropic: cómo llevar un agente de la idea a producción",
+      "resumen": "Guía que describe la metodología del equipo de ingenieros desplegados en cliente de Anthropic para llevar un agente a producción en empresas: cinco fases y 13 pasos, desde priorizar el caso de uso hasta construir con evals y pruebas en modo sombra, aprobar el lanzamiento y mantenerlo.",
+      "fecha": "2026-12-07",
+      "fuente": { "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents", "nombre": "Claude · Best practices", "oficial": true },
+      "formato": "guia",
+      "tags": ["agentes", "guia"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-08",
+        "notas": "Por qué encaja: transversal, marco para pasar agentes a producción en el grupo; sagitaz, útil para consultores que implementan agentes."
       }
     },
     {
