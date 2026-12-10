@@ -51,7 +51,7 @@ ClaudeNews/
 
 ## Cómo funciona la página
 
-- **Ediciones.** `data/editions.json` define periodos (`desde`–`hasta`). Un ítem pertenece a la edición cuyo rango contiene su `fecha`. Por defecto se muestra la más reciente; si hay varias, aparece un selector.
+- **Ediciones.** `data/editions.json` define periodos (`desde`–`hasta`). Un ítem pertenece a la edición cuyo rango contiene su `fecha`. Por defecto se muestra la más reciente; si hay varias, aparecen **pestañas de edición** bajo la portada, con el número de novedades de cada mes. Mientras la edición más reciente tenga menos de 6 novedades, un aviso enlaza a la anterior.
 - **Secciones** (diseño «Index»): portada · destacada + novedades · casos de uso · cronología · recursos · contacto.
   - La **destacada** es el ítem más reciente con `"featured": true`.
   - Los ítems `tipo: "caso"` van a **Cómo se podría aplicar**; el resto, a **Novedades**.
@@ -85,7 +85,7 @@ Explorador (diario) ──► Juez ──► PR con JSON ──► validate-pr.y
 
 1. **Explorador** (`agents/explorador.md`): rutina de Claude Code en la nube, **lunes a viernes a las 06:00 UTC** (07:00 en Madrid en invierno, 08:00 en verano). Busca en `agents/fuentes.json` novedades de las últimas 72 h que crucen Claude con los usos del grupo (Sagitaz ↔ Zoho, Woztell ↔ Meta/WhatsApp/ADS, Finanzas ↔ Zoho Books/Billing/ofimática/Cowork, Transversal ↔ plan Teams). Máximo 5 ítems al día; los lunes, como mucho 1 caso de uso (máx. 3 por edición). Si cambia de mes, crea la edición nueva. No repite nada publicado, en un PR abierto o en un PR cerrado sin merge.
 2. **Juez** (`agents/juez.md`): subagente independiente que solo ve el JSON y la fuente. Aprueba o rechaza con criterios fijos; lo rechazado se lista en el PR con el motivo.
-3. **PR:** rama `explorador/AAAA-MM-DD`, etiqueta `explorador`. Añade los ítems directamente a `data/items.json`. Si un día no hay nada relevante, no abre PR.
+3. **PR:** rama `explorador/AAAA-MM-DD`, etiqueta `explorador`. Añade los ítems directamente a `data/items.json`. Si un día no hay nada relevante, no abre PR. **Como mucho hay un PR del explorador abierto:** si el de días anteriores sigue sin mergear, añade las novedades a ese mismo PR (así no chocan entre sí).
 4. **Validación:** la GitHub Action ejecuta `scripts/validate.js`.
 5. **Aprobación humana:** el merge del PR es la aprobación. Para quitar un ítem, bórralo en la rama antes del merge. **Cerrar sin merge = rechazado**: no se vuelve a proponer.
 6. **Publicación:** Pages sirve `main` y la página lee los JSON. No hay que tocar el HTML.
@@ -110,4 +110,18 @@ Hace falta servir por HTTP (no `file://`) porque la página usa `fetch` y módul
 ```bash
 node scripts/validate.js            # todo, incluidas URLs
 node scripts/validate.js --offline  # sin red
+```
+
+## Si un PR tiene conflictos
+
+Pasa cuando se mergea algo en `main` mientras otro PR que toca los mismos datos sigue abierto. Se resuelve así:
+
+```bash
+git fetch origin
+git checkout -B <rama-del-pr> origin/<rama-del-pr>
+git merge origin/main
+node scripts/combinar.js     # une items.json, catalogo.json y editions.json sin perder nada
+git commit --no-edit
+node scripts/validate.js --offline
+git push origin <rama-del-pr>
 ```
