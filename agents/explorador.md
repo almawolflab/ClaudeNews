@@ -106,11 +106,16 @@ Para cada ítem aprobado, comprueba que su `fecha` cae en alguna edición de `da
 ## 8 · Escribir, validar y abrir el PR
 
 1. Si no queda **ningún** ítem aprobado: no crees rama ni PR. Termina con el informe (paso 9).
-2. Crea la rama `explorador/<hoy>` (si existe, `explorador/<hoy>-2`).
+2. **¿Ya hay un PR del explorador abierto?** Búscalo: `gh api 'repos/almawolflab/ClaudeNews/pulls?state=open' --jq '.[] | select(.labels[].name == "explorador") | {number, head: .head.ref}'`.
+   - **Si hay uno abierto: no abras otro.** Trabaja en su rama: `git fetch origin && git checkout -B <rama> origin/<rama> && git merge origin/main`. Si el merge da conflicto en los datos, ejecuta `node scripts/combinar.js` (une `items.json`, `catalogo.json` y `editions.json` sin perder nada) y termina con `git commit --no-edit`. Si queda algún otro archivo en conflicto, no lo resuelvas: anótalo en el informe y no hagas push.
+   - **Si no hay ninguno:** crea la rama `explorador/<hoy>` desde `origin/main`.
+   - *Por qué:* dos PRs del explorador abiertos a la vez tocan las mismas líneas de `items.json`; al mergear uno, el otro queda en conflicto.
 3. Añade los ítems a `data/items.json` → `items` (orden por `fecha` descendente) y pon `actualizado` = hoy. **No toques** HTML, CSS, JS, schemas ni otros archivos (salvo `data/editions.json` si el paso 7 lo pide y `agents/estado/catalogo.json` según el paso 3b).
 4. Ejecuta `node scripts/validate.js --offline` (schema, duplicados, destacada, `youtubeId`). Si da errores, corrige o **quita** el ítem que los cause y repite hasta **0 errores**; no abras el PR con errores. Las URLs no se comprueban aquí porque la validación `--offline` no hace red: ya las abriste tú en el paso 3 y la Action del PR las vuelve a comprobar desde GitHub.
 5. Commit: `contenido: N novedades (<hoy>)` con un cuerpo que liste los ids.
-6. Push y PR con `gh pr create --label explorador --title "ClaudeNews: N novedades (<hoy>)" --body-file <archivo>`. Si la etiqueta no existe, créala: `gh label create explorador --color C13B2F --description "PR del agente explorador"`.
+6. Push y PR:
+   - **PR nuevo:** `gh pr create --label explorador --title "ClaudeNews: N novedades (<hoy>)" --body-file <archivo>`. Si la etiqueta no existe, créala: `gh label create explorador --color C13B2F --description "PR del agente explorador"`.
+   - **PR ya abierto (paso 2):** push a su rama y actualízalo por la API REST: título con el total (`ClaudeNews: N novedades (<fecha del primero> → <hoy>)`) y añade al final de la descripción una sección `## Propuestas del explorador · <hoy>` con la tabla de hoy (no borres las de días anteriores): `gh api -X PATCH repos/almawolflab/ClaudeNews/pulls/<n> -f title=… -f body=…`.
 
 Descripción del PR (en Markdown):
 
@@ -139,4 +144,4 @@ Termina con un resumen corto: fecha, **cobertura** ("fuentes: N de 17", "búsque
 - Español. Nada interno o confidencial. Ninguna contraseña ni secreto en archivos, commits o PR.
 - Ninguna URL ni `youtubeId` inventado.
 - Como mucho 5 ítems por día y 1 caso por semana.
-- Un solo PR por ejecución. Nunca hagas push a `main` ni merge.
+- **Como mucho un PR del explorador abierto a la vez** (si ya hay uno, se añade a ese). Nunca hagas push a `main` ni merge.
