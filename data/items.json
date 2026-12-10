@@ -1,6 +1,40 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-10",
   "items": [
+    {
+      "id": "2026-12-09-herramientas-escritura-microsoft-365",
+      "tipo": "novedad",
+      "empresas": ["transversal", "finanzas"],
+      "titulo": "Las herramientas de escritura del conector de Microsoft 365 se activan por defecto en Team y Enterprise",
+      "resumen": "Desde el 9 de diciembre se activan gradualmente, con «Always ask», las herramientas de escritura de Microsoft 365 en organizaciones Team y Enterprise elegibles que añadieron el conector antes del 9 de noviembre. Lo bloqueado sigue bloqueado; las que estén en «Always allow» pueden usarse sin preguntar. Los administradores pueden revisarlas y bloquearlas en Connectors.",
+      "fecha": "2026-12-09",
+      "fuente": { "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on", "nombre": "Claude · Changelog", "oficial": true },
+      "tags": ["microsoft-365", "administracion", "conectores"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-10",
+        "notas": "Por qué encaja: transversal, afecta a la administración del plan Teams; finanzas, ofimática de Microsoft 365 (Word y Excel)."
+      }
+    },
+    {
+      "id": "2026-12-09-explore-artefactos-beta",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Explore, en beta: una página para encontrar y reutilizar artefactos de tus compañeros",
+      "resumen": "Explore, en beta en la web y el escritorio, reúne los artefactos que comparten los compañeros (paneles, calculadoras). Se usan tal cual o con «Make your own» se crea una copia privada editable. En Team elegible está activado por defecto; para aparecer, el artefacto se comparte con la empresa y mantiene «Show on Explore». Una copia puede incluir los archivos del original y los datos guardados.",
+      "fecha": "2026-12-09",
+      "fuente": { "url": "https://claude.com/changelog/explore-is-now-in-beta", "nombre": "Claude · Changelog", "oficial": true },
+      "tags": ["artefactos", "administracion"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-10",
+        "notas": "Por qué encaja: transversal, función del plan Teams con implicaciones para administradores."
+      }
+    },
     {
       "id": "2026-12-09-webinar-agentes-finanzas-rogo",
       "tipo": "docs",
