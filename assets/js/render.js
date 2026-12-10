@@ -226,12 +226,38 @@ export function renderChips(state, editionItems, onPick) {
   mount($('#chips-tipo'), chip('tipo', null, 'Todo'), TIPOS.map((t) => chip('tipo', t.id, t.label, countTipo(t.id))));
 }
 
-export function renderEditionPicker(ediciones, current, onChange) {
-  const picker = $('#edition-picker');
-  picker.hidden = ediciones.length < 2;
-  const select = $('#edition-select');
-  mount(select, ediciones.map((e) => h('option', { value: e.id, selected: e.id === current }, `${fmtEditionNumber(e.numero)} · ${e.periodo}`)));
-  select.onchange = () => onChange(select.value);
+/** Pestañas de edición (una por mes) con el número de ítems de cada una. */
+export function renderEditionTabs(ediciones, current, counts, onChange) {
+  $('#edition-tabs').hidden = ediciones.length < 2;
+  mount(
+    $('#edition-tab-list'),
+    ediciones.map((e) =>
+      h(
+        'button',
+        { type: 'button', class: 'tab', 'aria-current': String(e.id === current), dataset: { edicion: e.id }, onClick: () => onChange(e.id) },
+        e.periodo,
+        h('span', { class: 'tab-count', 'aria-label': `${counts[e.id] ?? 0} novedades` }, counts[e.id] ?? 0),
+      ),
+    ),
+  );
+}
+
+/**
+ * Mientras la edición más reciente tenga pocas novedades (inicio de mes), invita a ver la anterior.
+ */
+const POCAS = 6;
+export function renderEditionHint(ediciones, current, counts, onChange) {
+  const hint = $('#edition-hint');
+  const i = ediciones.findIndex((e) => e.id === current);
+  const anterior = ediciones[i + 1];
+  const mostrar = i === 0 && anterior && (counts[current] ?? 0) < POCAS;
+  hint.hidden = !mostrar;
+  if (!mostrar) return mount(hint);
+  mount(
+    hint,
+    `${ediciones[0].periodo} acaba de empezar.`,
+    h('button', { type: 'button', onClick: () => onChange(anterior.id) }, `Ver la edición de ${anterior.periodo} (${counts[anterior.id] ?? 0} novedades) →`),
+  );
 }
 
 /* ── Contenido filtrable ───────────────────────────────────────────────── */
