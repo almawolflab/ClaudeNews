@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "items": [
+    {
+      "id": "2026-12-10-claude-duet-disponible",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Claude Duet sale de la research preview y se activará en los planes Team el 17 de diciembre",
+      "resumen": "Claude Duet, agente proactivo que revisa herramientas conectadas (correo, calendario) y toma tareas sin que se lo pidan, sale de la preview. En Team se activa el 17 de diciembre; los propietarios pueden activarlo antes o mantenerlo apagado. Está diseñado para pedir confirmación antes de acciones importantes. No disponible en EEE, Reino Unido ni Suiza.",
+      "fecha": "2026-12-10",
+      "fuente": { "url": "https://claude.com/changelog/claude-duet-out-of-research-preview", "nombre": "Claude · Changelog", "oficial": true },
+      "tags": ["duet", "agentes", "administracion"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {
+        "juez": "juez-llm-v1",
+        "fecha": "2026-12-11",
+        "notas": "Por qué encaja: transversal, se activa por defecto en el plan Teams el 17 de diciembre y los propietarios controlan su activación."
+      }
+    },
     {
       "id": "2026-12-09-herramientas-escritura-microsoft-365",
       "tipo": "novedad",
@@ -52,6 +69,19 @@
         "fecha": "2026-12-07",
         "notas": "Por qué encaja: finanzas, agentes de Claude para flujos financieros en un webinar oficial."
       }
+    },
+    {
+      "id": "2026-12-08-claude-tag-slack-disponible",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Claude Tag ya está disponible de forma general en Slack para los planes Team y Enterprise",
+      "resumen": "Tras la beta pública, Claude Tag en Slack pasa a disponibilidad general para los planes Team y Enterprise: una vez que un Owner de la organización Claude lo configura, se puede añadir Claude a un canal y etiquetarlo (@Claude) en un hilo; Claude publica una checklist, la actualiza mientras trabaja y comparte el resultado en el mismo hilo.",
+      "fecha": "2026-12-08",
+      "fuente": { "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available", "nombre": "Claude · Changelog", "oficial": true },
+      "tags": ["claude-tag", "slack", "teams"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": { "juez": "juez-llm-v1", "fecha": "2026-12-09", "notas": "Por qué encaja: transversal, función del plan Team que pueden usar todas las empresas del grupo en Slack." }
     },
     {
       "id": "2026-12-07-claude-tag-github-solo-lectura",
