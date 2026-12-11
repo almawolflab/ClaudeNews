@@ -4,7 +4,7 @@ import { initGate } from './gate.js';
 import { initModal } from './modal.js';
 import { loadData, itemsOfEdition } from './data.js';
 import { readState, writeState } from './filters.js';
-import { renderStatic, renderChips, renderEditionPicker, renderContent, applySectionVisibility } from './render.js';
+import { renderStatic, renderChips, renderEditionTabs, renderEditionHint, renderContent, applySectionVisibility } from './render.js';
 
 let data = null;
 let state = null;
@@ -13,7 +13,13 @@ function render() {
   const ed = data.ediciones.find((e) => e.id === state.edicion);
   const editionItems = itemsOfEdition(data.items, ed);
   const statics = renderStatic(data, ed);
-  renderEditionPicker(data.ediciones, state.edicion, (id) => update({ edicion: id }));
+  const counts = Object.fromEntries(data.ediciones.map((e) => [e.id, itemsOfEdition(data.items, e).length]));
+  const irA = (id) => {
+    update({ edicion: id });
+    document.getElementById('novedades').scrollIntoView({ block: 'start' });
+  };
+  renderEditionTabs(data.ediciones, state.edicion, counts, (id) => update({ edicion: id }));
+  renderEditionHint(data.ediciones, state.edicion, counts, irA);
   renderChips(state, editionItems, (dim, value) => update({ [dim]: value }));
   const visible = renderContent(state, editionItems);
   applySectionVisibility(data.sitio, { ...visible, recursos: statics.recursos });

@@ -58,4 +58,6 @@ Explorador diario → juez → PR que añade ítems a `data/items.json` → `val
   - **Claude Academy:** `node scripts/catalogos.js academy [--guardar]` (sin fechas: compara con `agents/estado/catalogo.json`).
 - Formación (cursos, tutoriales, webinars) = `tipo: "docs"`, `formato: "enlace"`, tag `formacion`.
 - PRs del explorador: etiqueta `explorador`. Cerrar sin merge = rechazado para siempre.
+- **Como mucho un PR del explorador abierto a la vez**: si hay uno, el explorador añade a esa rama. Conflictos de datos → `node scripts/combinar.js` durante el merge (ver README).
+- Ediciones en la web: pestañas bajo la portada (`renderEditionTabs`) y aviso de «edición recién empezada» (`renderEditionHint`, menos de 6 ítems).
 - Rutina: lunes a viernes, 06:00 UTC. Se gestiona en https://claude.ai/code/routines.

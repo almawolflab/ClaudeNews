@@ -64,6 +64,13 @@
       </div>
     </section>
 
+    <nav class="edition-tabs" id="edition-tabs" aria-label="Ediciones" hidden>
+      <div class="edition-tabs-inner">
+        <span class="filter-label">Edición</span>
+        <div class="tabs" id="edition-tab-list"></div>
+      </div>
+    </nav>
+
     <div class="filters" role="region" aria-label="Filtros">
       <div class="filters-inner">
         <div class="filter-row">
@@ -73,10 +80,6 @@
         <div class="filter-row">
           <span class="filter-label" id="fl-tipo">Tipo</span>
           <div class="chips" role="group" aria-labelledby="fl-tipo" id="chips-tipo"></div>
-        </div>
-        <div class="filter-row filter-row--edition" id="edition-picker" hidden>
-          <label class="filter-label" for="edition-select">Edición</label>
-          <select class="select" id="edition-select"></select>
         </div>
       </div>
     </div>
@@ -90,6 +93,7 @@
           </div>
           <p class="section-intro" data-section-intro="novedades"></p>
         </div>
+        <p class="edition-hint" id="edition-hint" hidden></p>
         <div id="featured"></div>
         <div class="card-grid" id="grid"></div>
         <div class="empty" id="empty" hidden>
