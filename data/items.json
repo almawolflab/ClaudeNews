@@ -6,7 +6,7 @@
       "tipo": "novedad",
       "empresas": ["transversal"],
       "titulo": "Claude Duet sale de la research preview y se activará en los planes Team el 17 de diciembre",
-      "resumen": "Claude Duet, un agente proactivo que revisa herramientas conectadas como el correo y el calendario y toma tareas sin que se lo pidan, sale de la preview. En Team se activa el 17 de diciembre de 2026; los propietarios pueden activarlo antes o dejarlo desactivado. Está diseñado para pedir confirmación antes de acciones importantes (no siempre, p. ej. en tareas programadas). No disponible en EEE, Reino Unido ni Suiza.",
+      "resumen": "Claude Duet, agente proactivo que revisa herramientas conectadas (correo, calendario) y toma tareas sin que se lo pidan, sale de la preview. En Team se activa el 17 de diciembre; los propietarios pueden activarlo antes o mantenerlo apagado. Está diseñado para pedir confirmación antes de acciones importantes. No disponible en EEE, Reino Unido ni Suiza.",
       "fecha": "2026-12-10",
       "fuente": { "url": "https://claude.com/changelog/claude-duet-out-of-research-preview", "nombre": "Claude · Changelog", "oficial": true },
       "tags": ["duet", "agentes", "administracion"],
