@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "ideas": [
     {
       "fecha": "2026-12-16",
@@ -818,6 +818,84 @@
       ],
       "veredicto": "rechazado",
       "motivo": "Idea genérica de vídeo comercial; el tema no cambia cómo se usa la función."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-modelo-amenazas-chat",
+      "accion": "nuevo",
+      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Nace de la guía y del plugin, encaja con el chat de Valnatir y se puede probar."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-inventario-criptografia",
+      "accion": "nuevo",
+      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad",
+        "2026-12-08-salvaguardas-criptoanalisis"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Aplica el primer paso de la guía a lo que Valnatir desarrolla."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-facturas-portales-proveedores",
+      "accion": "nuevo",
+      "titulo": "Descargar las facturas de los portales de proveedores que piden un código por correo",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-12-18-codigos-verificacion-team"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Bajar facturas con el navegador de Cowork ya era posible: la novedad solo ahorra copiar un código que alguien aprueba igualmente; depende de un conector de correo sin confirmar."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-11-23-caso-revision-codigo-cifrado",
+      "accion": "reforzar",
+      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-11-23-claude-ship",
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Refuerzo: la guía añade una prueba con fallos reales y un registro de excepciones."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
+      "accion": "reforzar",
+      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-11-24-skills-sobre-mcp",
+        "2026-12-18-skills-servidores-mcp-ga"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Refuerzo: skills MCP en GA y activación por defecto en Team el 21-01-2027."
     }
   ]
 }

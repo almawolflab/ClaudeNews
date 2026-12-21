@@ -1,6 +1,65 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "items": [
+    {
+      "id": "2026-12-18-archivos-conectores",
+      "tipo": "novedad",
+      "empresas": ["transversal", "finanzas"],
+      "titulo": "Claude ya puede enviar y guardar archivos con las apps conectadas",
+      "resumen": "Claude envía archivos a apps conectadas compatibles o los guarda desde ellas (p. ej. una presentación al almacenamiento en la nube). En Team y Enterprise viene desactivado: un Owner debe activarlo. Solo con conectores del directorio cuyo desarrollador haya añadido soporte de archivos. Pide confirmación antes del primer envío a cada app. La página no menciona el EEE.",
+      "fecha": "2026-12-18",
+      "fuente": {"url": "https://claude.com/changelog/files-now-work-with-connectors", "nombre": "Claude · Changelog", "oficial": true},
+      "tags": ["conectores", "archivos", "administracion"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-21", "notas": "Transversal: función del plan Team que activa un Owner. Finanzas: mover documentos entre Claude y las apps conectadas."}
+    },
+    {
+      "id": "2026-12-18-codigos-verificacion-team",
+      "tipo": "novedad",
+      "empresas": ["transversal"],
+      "titulo": "Claude puede encontrar códigos de verificación en tareas de navegador (plan Team)",
+      "resumen": "En una tarea de navegador (Cowork, Claude in Chrome o navegador cloud), Claude localiza un código de verificación en dos pasos en una app conectada (p. ej. el correo) y lo rellena tras aprobación del usuario. Team: activado por defecto; los admins pueden desactivarlo en Organization settings. Enterprise: por defecto el 19 de enero de 2027. Team y Enterprise no incluyen el navegador cloud.",
+      "fecha": "2026-12-18",
+      "fuente": {"url": "https://claude.com/changelog/claude-finds-verification-codes", "nombre": "Claude · Changelog", "oficial": true},
+      "tags": ["team", "seguridad", "navegador"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-21", "notas": "Transversal: función del plan Team con control de administración."}
+    },
+    {
+      "id": "2026-12-18-skills-servidores-mcp-ga",
+      "tipo": "novedad",
+      "empresas": ["sagitaz", "transversal"],
+      "titulo": "Las skills que entregan los servidores MCP, disponibles de forma general",
+      "resumen": "Al conectar un servidor MCP, este puede dar a Claude instrucciones (skills) para hacer mejor las tareas. Pro, Max y Ultra: activado por defecto. Team y Enterprise: incluido pero desactivado; un admin puede activarlo, y el 21 de enero de 2027 se activará por defecto para miembros elegibles salvo que los admins cambien dos ajustes antes.",
+      "fecha": "2026-12-18",
+      "fuente": {"url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available", "nombre": "Claude · Changelog", "oficial": true},
+      "tags": ["mcp", "skills", "team"],
+      "featured": true,
+      "estado": "aprobado",
+      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-21", "notas": "Sagitaz: skills de conectores MCP como el de Zoho. Transversal: cambio del plan Team con fecha de activación por defecto."},
+      "destacadoDesde": "2026-12-21",
+      "puntos": [
+        "En Team está desactivado: un admin puede activarlo ya.",
+        "El 21 de enero de 2027 se activará por defecto para miembros elegibles salvo que los admins cambien dos ajustes antes.",
+        "Útil para conectores como el de Zoho si su servidor MCP ofrece skills."
+      ]
+    },
+    {
+      "id": "2026-12-18-guia-siete-proyectos-seguridad",
+      "tipo": "docs",
+      "empresas": ["valnatir"],
+      "titulo": "Guía: siete proyectos de seguridad para empezar ya (incluye migración post-cuántica)",
+      "resumen": "Michael Moore, responsable de ciberseguridad de Anthropic, describe siete proyectos a largo plazo para reforzarse frente a ataques potenciados por IA, cada uno con un primer paso: observabilidad, mapa de activos, resiliencia, parcheo, revisión de seguridad con IA en cada cambio de código, respuesta a incidentes y criptografía post-cuántica (inventario y migración a estándares NIST).",
+      "fecha": "2026-12-18",
+      "fuente": {"url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now", "nombre": "Claude · Recursos", "oficial": true},
+      "formato": "guia",
+      "tags": ["seguridad", "post-cuantica", "guia"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-21", "notas": "Valnatir: incluye revisión de seguridad con IA en el código y migración a criptografía post-cuántica."}
+    },
     {
       "id": "2026-12-17-claude-sheets-disponible",
       "tipo": "novedad",
@@ -315,8 +374,7 @@
       "fecha": "2026-12-09",
       "fuente": { "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor", "nombre": "Microsoft Learn", "oficial": true },
       "tags": ["microsoft-365", "copilot", "privacidad"],
-      "featured": true,
-      "destacadoDesde": "2026-12-16",
+      "featured": false,
       "estado": "aprobado",
       "validacion": { "juez": "juez-llm-v1", "fecha": "2026-12-16", "notas": "El blog es del 5 de noviembre, con nota del 9 de diciembre, y no recoge el flex routing ni la opción que conservan quienes ya tenían Claude; Microsoft Learn sí confirma todo, con fecha 9 de diciembre. Se quita woztell: no trata de WhatsApp." }
     },
