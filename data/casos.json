@@ -151,38 +151,6 @@
       }
     },
     {
-      "id": "2026-12-15-caso-tareas-largas-maquina-propia",
-      "titulo": "Dejar trabajando a Claude Code en una máquina propia del equipo, sin el portátil encendido",
-      "resumen": "Las tareas largas del chat (pasar todas las pruebas, actualizar dependencias, una refactorización) se lanzan desde Claude Desktop en una máquina Linux propia y dedicada. Siguen allí con el portátil cerrado y el repositorio no sale a máquinas en la nube de terceros.",
-      "fecha": "2026-12-15",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-12-15-ssh-claude-desktop-disponible"
-      ],
-      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro con cifrado resistente a computación cuántica, una webapp responsive. Dónde ejecuta hoy Claude Code y si tiene máquinas de desarrollo propias está por confirmar.",
-      "implementacion": "En la pestaña Code se añade una conexión SSH a una máquina propia y Claude Code trabaja allí como el usuario. La tarea sigue con el portátil cerrado; las de más de seis horas o con conectores piden mantener Desktop conectado. Sin worktree y con reglas allow o denyInsteadOfPrompting, para no esperar permisos. La máquina, sin claves de producción, con la configuración del caso de blindaje y una credencial de Git propia (no se reenvía el agente SSH). Ojo: Desktop copia sin filtrar plugins y skills, con sus secretos. Lo que Claude lee se envía al modelo igual que siempre. Por confirmar: si el plan da el inicio de sesión de 30 días y si el administrador puede limitar a qué máquinas conectarse.",
-      "conectores": [],
-      "referencia": null,
-      "primerPaso": "En una máquina virtual Linux con una copia del repositorio sin claves reales, conectar Claude Desktop por SSH, lanzar la batería de pruebas completa con una corrección pendiente, cerrar el portátil una hora y revisar al volver qué terminó y dónde se paró.",
-      "esfuerzo": "bajo",
-      "impacto": "Tareas largas que avanzan fuera del horario sin ocupar el portátil y con el código en máquinas propias; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "ssh",
-        "seguridad"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
       "id": "2026-12-14-caso-campana-comentada-por-cliente",
       "titulo": "Propuestas visuales de campaña con la marca del cliente y comentarios sobre el propio diseño",
       "resumen": "Del briefing de una campaña salen en el mismo chat varias propuestas de anuncio con la marca del cliente. El cliente comenta encima del diseño y una persona de Woztell pide a Claude que aplique los cambios, sin pasar versiones por correo.",
@@ -597,42 +565,6 @@
       ],
       "validacion": {
         "validador": "Validador de Sagitaz",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-11-23-caso-claude-code-blindado",
-      "titulo": "Blindar Claude Code para desarrollar el chat sin exponer claves ni secretos",
-      "resumen": "Valnatir convierte la guía oficial de seguridad en una configuración propia: Claude Code trabaja aislado, no puede leer claves, solo se conecta a sitios aprobados y pide permiso en lo irreversible.",
-      "fecha": "2026-11-23",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-11-23-guia-seguridad-agentes-codigo"
-      ],
-      "procesoActual": "Valnatir desarrolla un chat con cifrado resistente a computación cuántica y tiene conocimiento técnico para securizar sistemas. Una clave filtrada afectaría a la confianza en el producto. Cómo tiene configurado hoy Claude Code está por confirmar.",
-      "implementacion": "La guía separa controles de juicio y límites fijos. Con ella se prepara una configuración común: sandbox obligatorio, reglas que deniegan leer las rutas de claves, lista cerrada de dominios (con regla aparte para WebFetch, que la lista no cubre) y hooks que bloquean confirmar secretos, también si el hook falla. Piden aprobación humana los cambios en producción y la rotación de credenciales. Después se ataca a propósito: instrucciones ocultas en una dependencia o una web para ver si algo sale. Límites: el sandbox funciona en macOS, Linux y WSL2, no en Windows nativo; SSO, RBAC y la API de auditoría que cita la guía son solo de Enterprise y quedan fuera. Ningún control lo evita todo.",
-      "conectores": [],
-      "referencia": {
-        "empresa": "Stripe",
-        "descripcion": "Ejecuta Claude Code en máquinas virtuales aisladas y desechables, una por tarea, sin acceso a datos ni servicios de producción.",
-        "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
-      },
-      "primerPaso": "En un repositorio de prueba con claves falsas, aplicar la configuración y lanzar cinco intentos de fuga (leer la clave, enviarla fuera, confirmarla en Git…). Anotar cuáles se bloquean y cuáles no.",
-      "esfuerzo": "medio",
-      "impacto": "Menor riesgo de filtrar claves al programar con agentes; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "seguridad",
-        "secretos"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
         "fecha": null,
         "conforme": null,
         "notas": ""
