@@ -24,6 +24,7 @@ Un solo fallo = `rechazado`, salvo que se arregle cambiando una frase.
 | 6 | **Es honesta** | Afirma sobre la empresa algo que `agents/empresas.md` no dice, inventa cifras, o la `referencia` no dice lo citado |
 | 7 | **Es pública** | Contiene clientes, sociedades, personas, qué plan tiene una empresa u otro dato interno |
 | 8 | **Se puede probar** | `primerPaso` no es pequeño, o usa datos reales |
+| 9 | **No toca el producto de Valnatir** | Propone que Claude haga, sustituya, rediseñe o revise su chat: cifrado, seguridad, arquitectura, pantallas o funciones (ver «Condiciones comunes» de `agents/empresas.md`). No se arregla cambiando una frase: rechaza |
 
 **Sobre lo que está «por confirmar»:** vale para cómo trabaja la empresa por dentro. No vale para la función de la que depende todo el caso: si la fuente no la sostiene, falla el criterio 4.
 

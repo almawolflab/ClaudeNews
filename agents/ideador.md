@@ -30,6 +30,7 @@ Todo está en el repositorio. No uses la web de ClaudeNews.
 
 **Descarta tú solo lo que no tiene arreglo:**
 - la función que necesita no existe, es solo de Enterprise, no está en el EEE o tiene un límite que impide el caso;
+- toca el producto de Valnatir (ver «Condiciones comunes» de `agents/empresas.md`);
 - describe un proyecto activo tal como ya funciona, o repite un caso existente o una idea ya evaluada;
 - se sostiene igual al quitar las novedades;
 - no tiene nada que ver con a qué se dedica la empresa.
