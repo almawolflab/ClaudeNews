@@ -1,9 +1,152 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "conectoresActivos": [
     "zoho"
   ],
   "casos": [
+    {
+      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
+      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
+      "resumen": "Woztell ofrece a sus clientes un conector propio con skills de buenas prácticas: redactar plantillas, preparar un envío o revisar una automatización. Antes de enviar nada, el servidor pide confirmación.",
+      "fecha": "2026-12-18",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-11-24-skills-sobre-mcp",
+        "2026-12-18-skills-servidores-mcp-ga"
+      ],
+      "procesoActual": "Woztell es proveedor oficial de la API de WhatsApp Business y vende chatbots, automatizaciones y soluciones de atención y venta, en proyectos o paquetes cerrados. No consta que tenga hoy un conector para Claude.",
+      "implementacion": "El servidor expone acciones sobre la API de WhatsApp y entrega skills (cómo escribir una plantilla o preparar un envío) que se actualizan sin que el cliente instale nada. Desde el 18 de diciembre las skills de MCP ya no son beta: en Pro, Max y Ultra están activas y en Team y Enterprise se activan por defecto el 21 de enero de 2027, salvo que un Owner las mantenga apagadas. Si el conector entra en el Directorio, Anthropic escanea cada versión de las skills antes de cargarlas. Con elicitation, pide confirmación antes de un envío. Límites: 100 skills por servidor. Otros proveedores, como Wati, ya tienen servidor. Por confirmar: alojamiento, permisos y demanda. Hoy no activo.",
+      "conectores": [
+        "woztell"
+      ],
+      "referencia": {
+        "empresa": "Shopify",
+        "descripcion": "Publica skills en su servidor MCP para que Claude ayude a diseñar y actualizar la tienda de un comerciante de principio a fin.",
+        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+      },
+      "primerPaso": "Con un número de prueba y contactos ficticios, montar un servidor con una herramienta de plantillas, una skill de redacción y una confirmación previa al envío. Enseñarlo a dos personas del equipo.",
+      "esfuerzo": "alto",
+      "impacto": "Un producto nuevo para los clientes de Woztell que ya usan Claude, con control antes de cada envío; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "mcp",
+        "whatsapp",
+        "producto"
+      ],
+      "validacion": {
+        "validador": "Validador de Woztell",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
+    {
+      "id": "2026-11-23-caso-revision-codigo-cifrado",
+      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "resumen": "Claude revisa cada cambio del chat y ayuda a corregirlo. Una política escrita en el repositorio exige siempre a dos personas si se toca el cifrado, las claves o el acceso, y pide menos en textos o estilos.",
+      "fecha": "2026-12-18",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-11-23-claude-ship",
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro con cifrado resistente a computación cuántica, una webapp. Cómo revisa y aprueba hoy los cambios de código, y si lo aloja en GitHub, está por confirmar.",
+      "implementacion": "Code Review analiza cada pull request; PR Steward (beta) atiende fallos de pruebas y comentarios, sin aprobar ni fusionar. Claude Approvals (beta) lee la política del repositorio, que fija por carpeta cuántas personas aprueban: en cifrado, nunca Claude, y la política excluye al autor, que si no cuenta como persona. Como recomienda la guía de seguridad de Anthropic, se empieza en modo observación hasta que el equipo confíe en los avisos (se factura igual) y luego pasa a comprobación obligatoria en GitHub, con un registro de excepciones. Requisitos: repositorio en GitHub (conexión hoy no activa), un administrador y créditos de uso con límite de gasto. No sustituye una auditoría criptográfica.",
+      "conectores": [
+        "github"
+      ],
+      "referencia": {
+        "empresa": "TrueNAS",
+        "descripcion": "En un cambio del cifrado ZFS, Code Review encontró un error previo que borraba en silencio la caché de claves de cifrado en cada sincronización.",
+        "url": "https://claude.com/resources/articles/code-review"
+      },
+      "primerPaso": "En un repositorio privado de prueba, sin secretos ni datos de usuarios, reproducir los cambios que introdujeron los últimos fallos de seguridad ya corregidos del chat (el primer paso que propone la guía) y pasarles la revisión en modo observación con un límite de gasto bajo. Contar cuántos habría parado y cuántos avisos sobraron.",
+      "esfuerzo": "medio",
+      "impacto": "Fallos detectados antes y más atención humana en el código que protege los mensajes; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "claude-code",
+        "github",
+        "seguridad"
+      ],
+      "validacion": {
+        "validador": "Validador de Valnatir",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
+    {
+      "id": "2026-12-18-caso-modelo-amenazas-chat",
+      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
+      "resumen": "Claude redacta un modelo de amenazas del chat (entradas, flujos de datos, límites de confianza) que el equipo revisa y guarda en el repositorio. Cada cambio que lo afecta lo actualiza en el mismo pull request, y cada análisis de seguridad lo recibe para saber qué fallos importan de verdad.",
+      "fecha": "2026-12-18",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro con cifrado resistente a computación cuántica, una webapp responsive, y tiene conocimiento técnico para securizar sistemas. Si hoy mantiene un modelo de amenazas escrito, y cómo lo actualiza, está por confirmar.",
+      "implementacion": "La guía de Anthropic recomienda un modelo de amenazas en cada repositorio, actualizado en el mismo pull request, y que un agente compare cada cambio con él y señale entradas, flujos, dependencias o límites de confianza nuevos. El plugin Claude Security (beta, planes de pago) lo redacta con /claude-security:threat-model y, tras revisión humana, lo guarda en .claude-security/threat-model.md. Para asegurarse de que un análisis del repositorio o de una rama lo lea, hay que nombrarlo en la petición. Aviso de la documentación: un dato erróneo en el modelo puede ocultar un fallo. El servicio gestionado de Claude Security es solo Enterprise y queda fuera.",
+      "conectores": [],
+      "referencia": null,
+      "primerPaso": "En una copia del repositorio sin secretos, generar el modelo, revisarlo entre dos personas y hacer tres cambios de prueba (un punto de entrada nuevo, una dependencia nueva y un cambio en el intercambio de claves) para ver si el análisis de la rama, con el modelo nombrado en la petición, los señala.",
+      "esfuerzo": "medio",
+      "impacto": "Revisiones que separan lo grave de lo menor según cómo está hecho el chat, con un modelo que no se queda viejo; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "claude-code",
+        "seguridad",
+        "modelo-de-amenazas"
+      ],
+      "validacion": {
+        "validador": "Validador de Valnatir",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
+    {
+      "id": "2026-12-18-caso-inventario-criptografia",
+      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
+      "resumen": "Claude Code recorre el código y la configuración del chat y apunta cada uso de criptografía: librerías, algoritmos, certificados, intercambio de claves y firmas. El equipo ve qué partes, además de los mensajes, siguen sin protección post-cuántica y cuáles dependen de proveedores.",
+      "fecha": "2026-12-18",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad",
+        "2026-12-08-salvaguardas-criptoanalisis"
+      ],
+      "procesoActual": "Valnatir desarrolla su chat con cifrado resistente a computación cuántica. Si existe hoy un inventario de la criptografía que no es la de los mensajes (conexiones, firmas, certificados, servicios de terceros) está por confirmar.",
+      "implementacion": "La guía de Anthropic propone empezar la migración post-cuántica por un inventario de intercambio de claves y firmas en aplicaciones, infraestructura y proveedores, que los agentes mantienen al día escaneando código y configuración, y diseñar para poder cambiar de algoritmo sin rehacer (crypto agility, NIST). Claude Code genera el inventario en un archivo del repositorio y lo revisa cuando cambian dependencias o certificados. Según la salvaguarda de diciembre, buscar fallos en código criptográfico no se pretende restringir, pero diseñar criptografía nueva sí puede bloquearse. A los proveedores se les pide su calendario.",
+      "conectores": [],
+      "referencia": null,
+      "primerPaso": "En una copia del repositorio, pedir a Claude Code el inventario de una sola parte (por ejemplo, el servidor y sus dependencias) con algoritmo, uso, responsable y si es post-cuántico, y que dos personas lo comprueben a mano.",
+      "esfuerzo": "medio",
+      "impacto": "Saber qué queda sin protección post-cuántica fuera de los mensajes y poder mostrarlo a quien compra el chat; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "claude-code",
+        "seguridad",
+        "post-cuantica"
+      ],
+      "validacion": {
+        "validador": "Validador de Valnatir",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
     {
       "id": "2026-11-10-caso-panel-cobros-en-vivo",
       "titulo": "Panel de facturación y cobros que cada empresa consulta sin entrar en Zoho Books",
@@ -596,44 +739,6 @@
       }
     },
     {
-      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
-      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
-      "resumen": "Woztell ofrece a sus clientes un conector propio con skills de buenas prácticas: redactar plantillas, preparar un envío o revisar una automatización. Antes de enviar nada, el servidor pide confirmación.",
-      "fecha": "2026-11-24",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-11-24-skills-sobre-mcp"
-      ],
-      "procesoActual": "Woztell es proveedor oficial de la API de WhatsApp Business y vende chatbots, automatizaciones y soluciones de atención y venta, en proyectos o paquetes cerrados. No consta que tenga hoy un conector para Claude.",
-      "implementacion": "El servidor expone acciones sobre la API de WhatsApp. Con Skills over MCP (beta) añade skills, por ejemplo cómo escribir una plantilla, que se actualizan sin que el cliente instale nada. Con elicitation, se detiene y muestra destinatarios y coste antes de un envío; con tasks, un envío largo sigue en segundo plano. En Team, un administrador debe activar las skills; en Enterprise aún no están, y tasks y elicitation se están desplegando. El MCP oficial de Meta es para desarrollo y pruebas, no para envíos a escala, y otros proveedores, como Wati, ya tienen el suyo: el valor estaría en las skills y la confirmación. Por confirmar: alojamiento, permisos y demanda. El conector hoy no está activo.",
-      "conectores": [
-        "woztell"
-      ],
-      "referencia": {
-        "empresa": "Shopify",
-        "descripcion": "Publica skills en su servidor MCP para que Claude ayude a diseñar y actualizar la tienda de un comerciante de principio a fin.",
-        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
-      },
-      "primerPaso": "Con un número de prueba y contactos ficticios, montar un servidor con una herramienta de plantillas, una skill de redacción y una confirmación previa al envío. Enseñarlo a dos personas del equipo.",
-      "esfuerzo": "alto",
-      "impacto": "Un producto nuevo para los clientes de Woztell que ya usan Claude, con control antes de cada envío; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "mcp",
-        "whatsapp",
-        "producto"
-      ],
-      "validacion": {
-        "validador": "Validador de Woztell",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
       "id": "2026-11-23-caso-claude-code-blindado",
       "titulo": "Blindar Claude Code para desarrollar el chat sin exponer claves ni secretos",
       "resumen": "Valnatir convierte la guía oficial de seguridad en una configuración propia: Claude Code trabaja aislado, no puede leer claves, solo se conecta a sitios aprobados y pide permiso en lo irreversible.",
@@ -661,44 +766,6 @@
         "claude-code",
         "seguridad",
         "secretos"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-11-23-caso-revision-codigo-cifrado",
-      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
-      "resumen": "Claude revisa cada cambio del chat y ayuda a corregirlo. Una política escrita en el repositorio exige siempre a dos personas si se toca el cifrado, las claves o el acceso, y pide menos en textos o estilos.",
-      "fecha": "2026-11-23",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-11-23-claude-ship"
-      ],
-      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro con cifrado resistente a computación cuántica, una webapp. Cómo revisa y aprueba hoy los cambios de código, y si lo aloja en GitHub, está por confirmar.",
-      "implementacion": "Code Review analiza cada pull request. PR Steward (beta) trabaja en fallos de pruebas y comentarios, sin aprobar ni fusionar. Claude Approvals (beta) lee la política del repositorio, que fija por carpeta cuántas personas aprueban y dónde puede aprobar Claude: en cifrado, nunca. La política debe excluir al autor, que si no cuenta como persona, y nombrar Code Review para que siga siendo automático. Se empieza en modo observación, que no bloquea pero se factura; después se hace obligatoria en GitHub. Requisitos: repositorio en GitHub (conexión hoy no activa), un administrador y créditos de uso. Hay límites de gasto para Code Review y PR Steward. No sustituye una auditoría criptográfica.",
-      "conectores": [
-        "github"
-      ],
-      "referencia": {
-        "empresa": "TrueNAS",
-        "descripcion": "En un cambio del cifrado ZFS, Code Review encontró un error previo que borraba en silencio la caché de claves de cifrado en cada sincronización.",
-        "url": "https://claude.com/resources/articles/code-review"
-      },
-      "primerPaso": "En un repositorio de prueba sin código real, con una carpeta «cifrado» y otra «interfaz», abrir cuatro cambios con fallos puestos a propósito y la política en modo observación, con un límite de gasto bajo.",
-      "esfuerzo": "medio",
-      "impacto": "Fallos detectados antes y más atención humana en el código que protege los mensajes; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "github",
-        "seguridad"
       ],
       "validacion": {
         "validador": "Validador de Valnatir",
