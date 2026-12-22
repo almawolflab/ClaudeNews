@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "ideas": [
     {
       "fecha": "2026-12-16",
@@ -896,6 +896,98 @@
       ],
       "veredicto": "aprobado",
       "motivo": "Refuerzo: skills MCP en GA y activación por defecto en Team el 21-01-2027."
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
+      "accion": "reforzar",
+      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-11-24-skills-sobre-mcp",
+        "2026-12-18-skills-servidores-mcp-ga",
+        "2026-12-22-curso-construir-servidor-mcp"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Refuerzo: el curso de MCP aporta decisiones concretas (no repetir un envío dudoso, separar consultas de envíos) y se aclara que no enseña skills."
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-vigilar-cambios-whatsapp",
+      "accion": "nuevo",
+      "titulo": "Aviso semanal de los cambios de Meta que afectan a los clientes de WhatsApp",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-22-webinar-tareas-programadas"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "No nace de la novedad: las tareas programadas ya existían y el webinar solo aporta consejos generales."
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-voz-de-marca-chatbot",
+      "accion": "nuevo",
+      "titulo": "Dar a cada chatbot el tono del cliente con ejemplos de respuestas reales",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-22-tutorial-ejemplos-en-prompt"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Depende de que el bot redacte con Claude y la ayuda pública solo documenta OpenAI; se puede volver a proponer si se confirma un bot con Claude."
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-informe-semanal-cliente",
+      "accion": "nuevo",
+      "titulo": "Borrador semanal del estado de cada implantación, escrito para el cliente",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-22-webinar-tareas-programadas"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "La ayuda ya describía este uso con herramientas de proyectos; el webinar no añade ninguna función."
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-pendientes-antes-del-cierre",
+      "accion": "nuevo",
+      "titulo": "Lista semanal de lo que falta para cerrar el mes en cada empresa",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-12-22-webinar-tareas-programadas"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "No nace del webinar, Zoho Books ya muestra los movimientos sin clasificar y la ayuda desaconseja tareas programadas con información sensible."
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-vigilar-demanda-postcuantica",
+      "accion": "nuevo",
+      "titulo": "Seguimiento semanal de licitaciones y normas que piden comunicaciones seguras o cifrado post-cuántico",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-22-webinar-tareas-programadas"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "La búsqueda periódica ya existía y el webinar no la cambia; lo que aporta frente a los avisos por correo queda por confirmar."
     }
   ]
 }

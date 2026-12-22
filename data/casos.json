@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "conectoresActivos": [
     "zoho"
   ],
@@ -8,16 +8,17 @@
       "id": "2026-11-24-caso-mcp-whatsapp-clientes",
       "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
       "resumen": "Woztell ofrece a sus clientes un conector propio con skills de buenas prácticas: redactar plantillas, preparar un envío o revisar una automatización. Antes de enviar nada, el servidor pide confirmación.",
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-22",
       "empresas": [
         "woztell"
       ],
       "novedadIds": [
         "2026-11-24-skills-sobre-mcp",
-        "2026-12-18-skills-servidores-mcp-ga"
+        "2026-12-18-skills-servidores-mcp-ga",
+        "2026-12-22-curso-construir-servidor-mcp"
       ],
       "procesoActual": "Woztell es proveedor oficial de la API de WhatsApp Business y vende chatbots, automatizaciones y soluciones de atención y venta, en proyectos o paquetes cerrados. No consta que tenga hoy un conector para Claude.",
-      "implementacion": "El servidor expone acciones sobre la API de WhatsApp y entrega skills (cómo escribir una plantilla o preparar un envío) que se actualizan sin que el cliente instale nada. Desde el 18 de diciembre las skills de MCP ya no son beta: en Pro, Max y Ultra están activas y en Team y Enterprise se activan por defecto el 21 de enero de 2027, salvo que un Owner las mantenga apagadas. Si el conector entra en el Directorio, Anthropic escanea cada versión de las skills antes de cargarlas. Con elicitation, pide confirmación antes de un envío. Límites: 100 skills por servidor. Otros proveedores, como Wati, ya tienen servidor. Por confirmar: alojamiento, permisos y demanda. Hoy no activo.",
+      "implementacion": "El servidor expone la API de WhatsApp y entrega skills (cómo escribir una plantilla o preparar un envío) que Woztell actualiza. Ya no son beta; en Team un Owner puede activarlas y el 21 de enero de 2027 se activan por defecto, salvo que las mantenga apagadas. El curso enseña a construir el servidor (no las skills): una herramienta por tarea, consultas separadas de envíos, prueba con MCP Inspector, URL pública y OAuth para que cada cliente vea solo lo suyo. Si un envío puede haber salido, el error pide a Claude no repetirlo. Con elicitation (llegando a Team), confirma antes de enviar. Límite: 100 skills por servidor. Wati ya tiene uno. Por confirmar: alojamiento y demanda. Hoy no activo.",
       "conectores": [
         "woztell"
       ],

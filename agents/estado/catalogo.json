@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "academy": {
     "cursos": [
       "https://academy.claude.com/courses/ai-capabilities-and-limitations",
@@ -14,6 +14,7 @@
       "https://academy.claude.com/courses/ai-fluency-for-students",
       "https://academy.claude.com/courses/ai-fluency-framework-foundations",
       "https://academy.claude.com/courses/ai-native-sdlc-playbook",
+      "https://academy.claude.com/courses/build-an-mcp-server",
       "https://academy.claude.com/courses/building-effective-human-agent-teams",
       "https://academy.claude.com/courses/building-with-the-claude-api",
       "https://academy.claude.com/courses/claude-101",
@@ -23,6 +24,7 @@
       "https://academy.claude.com/courses/claude-with-amazon-bedrock",
       "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai",
       "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence",
+      "https://academy.claude.com/courses/give-claude-the-right-context",
       "https://academy.claude.com/courses/introduction-to-agent-skills",
       "https://academy.claude.com/courses/introduction-to-claude-cowork",
       "https://academy.claude.com/courses/introduction-to-claude-tag",
@@ -35,6 +37,7 @@
     ],
     "tutoriales": [
       "https://academy.claude.com/tutorials/a-discussion-guide-for-the-ai-fluency-index",
+      "https://academy.claude.com/tutorials/add-examples-to-a-prompt",
       "https://academy.claude.com/tutorials/best-practices-using-claude-tag",
       "https://academy.claude.com/tutorials/build-custom-artifacts-with-claude",
       "https://academy.claude.com/tutorials/building-a-powerpoint-with-claude",
@@ -73,7 +76,6 @@
       "https://academy.claude.com/tutorials/what-are-skills",
       "https://academy.claude.com/tutorials/what-does-ai-know-about-me",
       "https://academy.claude.com/tutorials/what-happens-when-you-talk-to-ai",
-      "https://academy.claude.com/tutorials/what-is-claude-managed-agents",
       "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models",
       "https://academy.claude.com/tutorials/writing-an-ai-diligence-statement"
     ]
