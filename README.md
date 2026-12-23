@@ -15,29 +15,34 @@ Un portal que cuenta qué hay de nuevo en Claude y para qué le puede servir a c
 
 ## Cómo se actualiza
 
-Cada mañana laborable, unos agentes de Claude preparan el contenido y una persona lo aprueba.
+Cada mañana laborable, unos agentes de Claude preparan el contenido.
 
 ```mermaid
 flowchart LR
     A[Explorador<br>busca novedades] --> B[Juez<br>comprueba la fuente]
     B --> C[Ideador<br>propone casos de uso]
     C --> D[Juez de casos<br>descarta lo que no aporta]
-    D --> E[Pull request]
-    E --> F[Una persona<br>lo aprueba]
-    F --> G[Web]
+    D --> R[Revisor<br>mira la propuesta entera]
+    R --> E[Pull request]
+    E -->|con casos de uso| F[Una persona<br>lo aprueba]
+    E -->|solo novedades| G[Web]
+    F --> G
 ```
 
 - Si no hay nada relevante, ese día no se propone nada.
 - No hay un número fijo de casos: se publican los que merecen la pena.
-- Nada llega a la web sin que una persona acepte la propuesta.
+- Ningún caso de uso llega a la web sin que una persona lo acepte. Las novedades revisadas sí pueden publicarse solas.
 
 ## Revisar una propuesta
 
-Las propuestas llegan como *pull requests* con la etiqueta `explorador`.
+Las propuestas llegan como *pull requests* con la etiqueta `explorador`. Un revisor automático comenta en cada una si está **lista para fusionar** o qué conviene mirar antes.
+
+Si solo trae novedades y está lista, **se fusiona sola a las 12:00**. Si trae casos de uso, espera a una persona.
 
 | Quiero… | Qué hago |
 |---|---|
 | Publicarlo todo | Fusionar la propuesta (*merge*) |
+| Que no se fusione sola | Ponerle la etiqueta `espera` |
 | Quitar una novedad | Borrarla de `data/items.json` en esa rama y fusionar |
 | Quitar un caso de uso | Borrarlo de `data/casos.json` en esa rama y fusionar |
 | Rechazarlo todo | Cerrar la propuesta sin fusionar: no se vuelve a proponer |

@@ -33,11 +33,21 @@ Una rutina de Claude Code en la nube se ejecuta de lunes a viernes a las 07:00 d
 | Juez | `juez.md` | Comprueba cada novedad contra su fuente |
 | Ideador | `ideador.md`, `empresas.md` | Lee la edición completa y propone, refuerza o retira casos. Solo actúa si ese día entra alguna novedad |
 | Juez de casos | `juez-casos.md` | Exige una cita de la fuente para cada función y descarta lo que no aporta |
+| Revisor | `revisor.md` | Mira la propuesta entera antes de avisarte: corrige lo evidente y dice si está lista para fusionar o qué decidir antes |
 
 - Lo ya juzgado queda en `agents/estado/casos-evaluados.json`, para no repetirlo.
 - Hay como mucho una propuesta abierta a la vez. Si la anterior sigue sin revisar, lo nuevo se añade a ella.
 - El contexto interno va en la instrucción privada de la rutina, en un bloque `<contexto_privado>`. **Nunca en este repositorio.**
 - La rutina solo puede abrir los dominios permitidos en la red de su entorno. Si añades una fuente, permite también su dominio.
+
+## Fusión automática y conflictos
+
+Son dos tareas de GitHub (`.github/workflows/`), sin agentes:
+
+- **`fusionar.yml`**, de lunes a viernes a las 12:00 en invierno (13:00 en verano). Fusiona la propuesta del explorador solo si lleva la etiqueta `lista`, no lleva `espera`, únicamente añade novedades, nadie la ha tocado desde la revisión y el resultado valida. Las condiciones están en `scripts/apta-para-fusion.js`. Se puede lanzar a mano en modo simulación desde la pestaña *Actions*.
+- **`conflictos.yml`**, cada vez que cambia `main`. Si la propuesta del explorador tiene conflictos de datos, los resuelve con `combinar.js`. Si no puede, lo dice en un comentario.
+
+Una propuesta que abre una edición nueva o trae casos de uso siempre espera a una persona. Para apagar la fusión automática, desactiva `fusionar.yml` en *Actions*.
 
 ## Añadir contenido a mano
 

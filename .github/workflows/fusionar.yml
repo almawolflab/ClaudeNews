@@ -1,0 +1,76 @@
+# Fusiona sola la PR del explorador cuando solo trae novedades y el revisor la dio por buena.
+# Para pararla: etiqueta «espera». Ver docs/guia-tecnica.md.
+name: Fusionar novedades revisadas
+
+on:
+  schedule:
+    - cron: '0 11 * * 1-5' # 12:00 en Madrid en invierno, 13:00 en verano
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: Solo decir qué haría, sin fusionar
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+  pages: write
+
+concurrency: pr-explorador
+
+jobs:
+  fusionar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      SIMULAR: ${{ github.event_name == 'workflow_dispatch' && inputs.simular }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Decidir y fusionar
+        run: |
+          set -euo pipefail
+          di() { echo "$1" | tee -a "$GITHUB_STEP_SUMMARY"; }
+
+          pr=$(gh pr list --label explorador --state open --json number,headRefName,headRefOid,isCrossRepository,labels,author \
+            --jq 'map(select(.isCrossRepository | not)) | first // empty')
+          [ -n "$pr" ] || { di "No hay ninguna PR del explorador abierta."; exit 0; }
+          n=$(jq -r .number <<<"$pr"); rama=$(jq -r .headRefName <<<"$pr"); head=$(jq -r .headRefOid <<<"$pr"); autor=$(jq -r .author.login <<<"$pr")
+          tiene() { jq -e --arg l "$1" 'any(.labels[]; .name == $l)' <<<"$pr" >/dev/null; }
+          ! tiene espera || { di "PR $n: tiene la etiqueta «espera». No se fusiona."; exit 0; }
+          tiene lista || { di "PR $n: el revisor no la ha marcado como «lista». Le toca a una persona."; exit 0; }
+
+          # Commit que vio el revisor: último comentario con la marca, escrito por quien abrió la PR.
+          revisado=$(gh api "repos/$GH_REPO/issues/$n/comments" --paginate \
+            | jq -rs --arg a "$autor" '[add[] | select(.user.login == $a) | .body | capture("<!-- revisado:(?<s>[0-9a-f]{40}) -->")? | .s] | last // ""')
+
+          git fetch -q origin "$rama"
+          node scripts/apta-para-fusion.js origin/main "$head" "$revisado" | tee -a "$GITHUB_STEP_SUMMARY" || { di "PR $n: no se fusiona sola."; exit 0; }
+
+          # Se valida el resultado de la fusión, no solo la rama.
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -q --detach origin/main
+          git merge -q --no-ff --no-commit "$head" || { di "PR $n: tiene conflictos. No se fusiona."; exit 0; }
+          node scripts/validate.js
+          git reset -q --hard origin/main
+
+          if [ "$SIMULAR" = true ]; then di "Simulación: la PR $n se habría fusionado."; exit 0; fi
+          gh pr merge "$n" --merge --match-head-commit "$head"
+          di "✅ PR $n fusionada."
+
+          # Una fusión hecha por una tarea de GitHub no publica la web: hay que pedirlo y comprobarlo.
+          git fetch -q origin main
+          gh api -X POST "repos/$GH_REPO/pages/builds" >/dev/null
+          url="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GH_REPO#*/}/data/items.json"
+          for i in $(seq 20); do
+            sleep 15
+            if curl -fsS "$url?v=$GITHUB_RUN_ID-$i" | cmp -s - <(git show origin/main:data/items.json); then di "Web publicada."; exit 0; fi
+          done
+          echo "::error::La PR $n está fusionada, pero la web no se ha actualizado en 5 minutos."; exit 1

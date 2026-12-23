@@ -55,6 +55,7 @@ Explorador diario → juez → PR que añade ítems a `data/items.json` → `val
 - `agents/explorador.md` — prompt completo del explorador. La rutina en la nube solo le dice "lee y sigue este archivo": **los cambios de comportamiento se hacen aquí**, no en la rutina.
 - `agents/juez.md` — prompt del juez de novedades (subagente independiente, criterios numerados, salida JSON).
 - `agents/ideador.md` + `agents/juez-casos.md` — casos de uso (`data/casos.json`): los lanza el explorador (paso 6) los días con novedades, sobre la edición completa y **sin cupos**. `agents/empresas.md` = a qué se dedica cada empresa (público: sin datos internos). `agents/estado/casos-evaluados.json` = ideas ya juzgadas.
+- `agents/revisor.md` — revisión final de la PR completa (paso 8): el explorador aplica sus correcciones y publica su veredicto en un comentario. Si solo hay novedades y está lista, la fusiona `.github/workflows/fusionar.yml` (condiciones en `scripts/apta-para-fusion.js`); `conflictos.yml` resuelve los conflictos de datos.
 - `agents/fuentes.json` — fuentes (URLs comprobadas), búsquedas por audiencia, `ventanaHoras` y `maxItemsDia`. Fuente principal: `claude.com/resources/product-updates`. Además, `catalogos`:
   - **Claude Marketplace:** `node scripts/catalogos.js marketplace --desde AAAA-MM-DD` (usa el `addedAt` de cada conector).
   - **Claude Academy:** `node scripts/catalogos.js academy [--guardar]` (sin fechas: compara con `agents/estado/catalogo.json`).
