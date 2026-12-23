@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "ideas": [
     {
       "fecha": "2026-12-16",
@@ -988,6 +988,54 @@
       ],
       "veredicto": "rechazado",
       "motivo": "La búsqueda periódica ya existía y el webinar no la cambia; lo que aporta frente a los avisos por correo queda por confirmar."
+    },
+    {
+      "fecha": "2026-12-23",
+      "edicion": "2026-12",
+      "id": "2026-12-07-caso-examen-skills-requisitos",
+      "accion": "reforzar",
+      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-07-guia-agentes-de-idea-a-produccion",
+        "2026-11-11-plugin-ders-dercas",
+        "2026-12-21-claude-opus-sonnet-5-6",
+        "2026-12-23-tutorial-esfuerzo-claude-code"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Los modelos 5.6 dan una primera comparación concreta y el tutorial añade el ajuste del esfuerzo por skill; se recuperan tres pasadas y proyectos reservados."
+    },
+    {
+      "fecha": "2026-12-23",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-expediente-proyecto-workdrive",
+      "accion": "nuevo",
+      "titulo": "Revisar y completar en WorkDrive el expediente de cada implantación antes de entregarla",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-18-archivos-conectores"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Lo central se sostiene sin la novedad y ninguna fuente confirma que el conector de WorkDrive admita las transferencias de archivos nuevas; se puede volver a proponer si se confirma."
+    },
+    {
+      "fecha": "2026-12-23",
+      "edicion": "2026-12",
+      "id": "2026-12-21-caso-diagramas-cliente-requisitos",
+      "accion": "nuevo",
+      "titulo": "Contrastar los diagramas y pantallazos del cliente con lo que contó en la reunión de requisitos",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-21-claude-opus-sonnet-5-6"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Comparar un diagrama con una transcripción ya se podía hacer con el modelo anterior y queda por confirmar cuánto mejora Opus 5.6 con ese material."
     }
   ]
 }

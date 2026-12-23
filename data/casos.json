@@ -1,9 +1,44 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "conectoresActivos": [
     "zoho"
   ],
   "casos": [
+    {
+      "id": "2026-12-07-caso-examen-skills-requisitos",
+      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
+      "resumen": "Con proyectos terminados y anonimizados se prepara un examen para el plugin de requisitos: qué debía detectar y qué no podía inventar. Se pasa antes de cada cambio de las skills y al llegar un modelo nuevo, como Opus 5.6 o Sonnet 5.6, para decidir con qué modelo y esfuerzo trabaja cada skill.",
+      "fecha": "2026-12-23",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-07-guia-agentes-de-idea-a-produccion",
+        "2026-11-11-plugin-ders-dercas",
+        "2026-12-21-claude-opus-sonnet-5-6",
+        "2026-12-23-tutorial-esfuerzo-claude-code"
+      ],
+      "procesoActual": "Sagitaz implanta la Suite Zoho y sus consultores disponen de un plugin propio para los documentos de requisitos. Cómo se prueban hoy los cambios del plugin está por confirmar.",
+      "implementacion": "La guía aporta el método: de cada proyecto se guardan transcripción, documentos aprobados y correcciones, y la rúbrica de los consultores mide requisitos olvidados, inventados o dados por viables sin serlo. Algunos se reservan para no ajustar las skills solo al examen. Con los modelos 5.6 se pasa el mismo examen al modelo anterior y al nuevo. El tutorial dice cómo ajustar: empezar en el esfuerzo por defecto, cambiar un nivel cada vez y anotar el consumo. En Claude Code se fija en cada skill. Claude puntúa y una persona revisa una muestra. Límites: cada pasada gasta uso y hace falta permiso para usar material de clientes. Por confirmar: cuántos proyectos conservan todo el recorrido.",
+      "conectores": [],
+      "referencia": null,
+      "primerPaso": "Escribir dos transcripciones ficticias con diez requisitos, dos contradicciones y una petición inviable en cada una. En Claude Code, pasar una skill del plugin tres veces con Opus 5.5 y tres con Opus 5.6, ambos en el esfuerzo por defecto, y comparar aciertos y consumo con la lista correcta de un consultor.",
+      "esfuerzo": "medio",
+      "impacto": "Cambios de skills y de modelo decididos con pruebas, sin empeorar lo que ya funcionaba; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "skills",
+        "evaluacion",
+        "requisitos"
+      ],
+      "validacion": {
+        "validador": "Validador de Sagitaz",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
     {
       "id": "2026-11-24-caso-mcp-whatsapp-clientes",
       "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
@@ -517,39 +552,6 @@
       ],
       "validacion": {
         "validador": "Sponsor",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-12-07-caso-examen-skills-requisitos",
-      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
-      "resumen": "Con proyectos terminados y anonimizados se prepara un examen para el plugin de requisitos: qué debía detectar y qué no podía inventar. Cada cambio de las skills o del modelo se prueba con él antes de que llegue a los consultores.",
-      "fecha": "2026-12-07",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-07-guia-agentes-de-idea-a-produccion",
-        "2026-11-11-plugin-ders-dercas"
-      ],
-      "procesoActual": "Sagitaz implanta la Suite Zoho y sus consultores disponen de un plugin propio para los documentos de requisitos. Cómo se prueban hoy los cambios del plugin está por confirmar.",
-      "implementacion": "El plugin es lo que se examina y la guía de Anthropic aporta el método. De cada proyecto se guardan la transcripción de partida, los documentos aprobados y lo que se corrigió después. Los consultores escriben la rúbrica: requisitos olvidados, requisitos inventados y funciones dadas por viables que no lo eran, con más peso para lo que sale caro corregir. Claude puntúa y una persona revisa una muestra. Cada corrección de un consultor se añade como caso nuevo y algunos proyectos se reservan para no ajustar las skills solo al examen. Límites: cada pasada completa gasta uso y hace falta permiso para usar material de clientes. Por confirmar: cuántos proyectos conservan todo el recorrido.",
-      "conectores": [],
-      "referencia": null,
-      "primerPaso": "Escribir dos transcripciones ficticias con diez requisitos, dos contradicciones y una petición inviable en cada una. Pasar el plugin tres veces y comparar con la lista correcta hecha por un consultor.",
-      "esfuerzo": "medio",
-      "impacto": "Mejoras del plugin sin empeorar lo que ya funcionaba y menos requisitos corregidos tarde; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "skills",
-        "evaluacion",
-        "requisitos"
-      ],
-      "validacion": {
-        "validador": "Validador de Sagitaz",
         "fecha": null,
         "conforme": null,
         "notas": ""
