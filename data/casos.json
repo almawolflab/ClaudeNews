@@ -80,110 +80,6 @@
       }
     },
     {
-      "id": "2026-11-23-caso-revision-codigo-cifrado",
-      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
-      "resumen": "Claude revisa cada cambio del chat y ayuda a corregirlo. Una política escrita en el repositorio exige siempre a dos personas si se toca el cifrado, las claves o el acceso, y pide menos en textos o estilos.",
-      "fecha": "2026-12-18",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-11-23-claude-ship",
-        "2026-12-18-guia-siete-proyectos-seguridad"
-      ],
-      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro con cifrado resistente a computación cuántica, una webapp. Cómo revisa y aprueba hoy los cambios de código, y si lo aloja en GitHub, está por confirmar.",
-      "implementacion": "Code Review analiza cada pull request; PR Steward (beta) atiende fallos de pruebas y comentarios, sin aprobar ni fusionar. Claude Approvals (beta) lee la política del repositorio, que fija por carpeta cuántas personas aprueban: en cifrado, nunca Claude, y la política excluye al autor, que si no cuenta como persona. Como recomienda la guía de seguridad de Anthropic, se empieza en modo observación hasta que el equipo confíe en los avisos (se factura igual) y luego pasa a comprobación obligatoria en GitHub, con un registro de excepciones. Requisitos: repositorio en GitHub (conexión hoy no activa), un administrador y créditos de uso con límite de gasto. No sustituye una auditoría criptográfica.",
-      "conectores": [
-        "github"
-      ],
-      "referencia": {
-        "empresa": "TrueNAS",
-        "descripcion": "En un cambio del cifrado ZFS, Code Review encontró un error previo que borraba en silencio la caché de claves de cifrado en cada sincronización.",
-        "url": "https://claude.com/resources/articles/code-review"
-      },
-      "primerPaso": "En un repositorio privado de prueba, sin secretos ni datos de usuarios, reproducir los cambios que introdujeron los últimos fallos de seguridad ya corregidos del chat (el primer paso que propone la guía) y pasarles la revisión en modo observación con un límite de gasto bajo. Contar cuántos habría parado y cuántos avisos sobraron.",
-      "esfuerzo": "medio",
-      "impacto": "Fallos detectados antes y más atención humana en el código que protege los mensajes; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "github",
-        "seguridad"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-12-18-caso-modelo-amenazas-chat",
-      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
-      "resumen": "Claude redacta un modelo de amenazas del chat (entradas, flujos de datos, límites de confianza) que el equipo revisa y guarda en el repositorio. Cada cambio que lo afecta lo actualiza en el mismo pull request, y cada análisis de seguridad lo recibe para saber qué fallos importan de verdad.",
-      "fecha": "2026-12-18",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-12-18-guia-siete-proyectos-seguridad"
-      ],
-      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro con cifrado resistente a computación cuántica, una webapp responsive, y tiene conocimiento técnico para securizar sistemas. Si hoy mantiene un modelo de amenazas escrito, y cómo lo actualiza, está por confirmar.",
-      "implementacion": "La guía de Anthropic recomienda un modelo de amenazas en cada repositorio, actualizado en el mismo pull request, y que un agente compare cada cambio con él y señale entradas, flujos, dependencias o límites de confianza nuevos. El plugin Claude Security (beta, planes de pago) lo redacta con /claude-security:threat-model y, tras revisión humana, lo guarda en .claude-security/threat-model.md. Para asegurarse de que un análisis del repositorio o de una rama lo lea, hay que nombrarlo en la petición. Aviso de la documentación: un dato erróneo en el modelo puede ocultar un fallo. El servicio gestionado de Claude Security es solo Enterprise y queda fuera.",
-      "conectores": [],
-      "referencia": null,
-      "primerPaso": "En una copia del repositorio sin secretos, generar el modelo, revisarlo entre dos personas y hacer tres cambios de prueba (un punto de entrada nuevo, una dependencia nueva y un cambio en el intercambio de claves) para ver si el análisis de la rama, con el modelo nombrado en la petición, los señala.",
-      "esfuerzo": "medio",
-      "impacto": "Revisiones que separan lo grave de lo menor según cómo está hecho el chat, con un modelo que no se queda viejo; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "seguridad",
-        "modelo-de-amenazas"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-12-18-caso-inventario-criptografia",
-      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
-      "resumen": "Claude Code recorre el código y la configuración del chat y apunta cada uso de criptografía: librerías, algoritmos, certificados, intercambio de claves y firmas. El equipo ve qué partes, además de los mensajes, siguen sin protección post-cuántica y cuáles dependen de proveedores.",
-      "fecha": "2026-12-18",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-12-18-guia-siete-proyectos-seguridad",
-        "2026-12-08-salvaguardas-criptoanalisis"
-      ],
-      "procesoActual": "Valnatir desarrolla su chat con cifrado resistente a computación cuántica. Si existe hoy un inventario de la criptografía que no es la de los mensajes (conexiones, firmas, certificados, servicios de terceros) está por confirmar.",
-      "implementacion": "La guía de Anthropic propone empezar la migración post-cuántica por un inventario de intercambio de claves y firmas en aplicaciones, infraestructura y proveedores, que los agentes mantienen al día escaneando código y configuración, y diseñar para poder cambiar de algoritmo sin rehacer (crypto agility, NIST). Claude Code genera el inventario en un archivo del repositorio y lo revisa cuando cambian dependencias o certificados. Según la salvaguarda de diciembre, buscar fallos en código criptográfico no se pretende restringir, pero diseñar criptografía nueva sí puede bloquearse. A los proveedores se les pide su calendario.",
-      "conectores": [],
-      "referencia": null,
-      "primerPaso": "En una copia del repositorio, pedir a Claude Code el inventario de una sola parte (por ejemplo, el servidor y sus dependencias) con algoritmo, uso, responsable y si es post-cuántico, y que dos personas lo comprueben a mano.",
-      "esfuerzo": "medio",
-      "impacto": "Saber qué queda sin protección post-cuántica fuera de los mensajes y poder mostrarlo a quien compra el chat; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "seguridad",
-        "post-cuantica"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
       "id": "2026-11-10-caso-panel-cobros-en-vivo",
       "titulo": "Panel de facturación y cobros que cada empresa consulta sin entrar en Zoho Books",
       "resumen": "Finanzas crea con Claude Data un panel por empresa con lo facturado, lo cobrado y lo vencido, y lo comparte en vivo con quien la dirige. Esa persona ve cifras recientes sin acceso a Zoho Books y sin pedir un informe.",
@@ -291,38 +187,6 @@
       }
     },
     {
-      "id": "2026-12-15-caso-tareas-largas-maquina-propia",
-      "titulo": "Dejar trabajando a Claude Code en una máquina propia del equipo, sin el portátil encendido",
-      "resumen": "Las tareas largas del chat (pasar todas las pruebas, actualizar dependencias, una refactorización) se lanzan desde Claude Desktop en una máquina Linux propia y dedicada. Siguen allí con el portátil cerrado y el repositorio no sale a máquinas en la nube de terceros.",
-      "fecha": "2026-12-15",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-12-15-ssh-claude-desktop-disponible"
-      ],
-      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro con cifrado resistente a computación cuántica, una webapp responsive. Dónde ejecuta hoy Claude Code y si tiene máquinas de desarrollo propias está por confirmar.",
-      "implementacion": "En la pestaña Code se añade una conexión SSH a una máquina propia y Claude Code trabaja allí como el usuario. La tarea sigue con el portátil cerrado; las de más de seis horas o con conectores piden mantener Desktop conectado. Sin worktree y con reglas allow o denyInsteadOfPrompting, para no esperar permisos. La máquina, sin claves de producción, con la configuración del caso de blindaje y una credencial de Git propia (no se reenvía el agente SSH). Ojo: Desktop copia sin filtrar plugins y skills, con sus secretos. Lo que Claude lee se envía al modelo igual que siempre. Por confirmar: si el plan da el inicio de sesión de 30 días y si el administrador puede limitar a qué máquinas conectarse.",
-      "conectores": [],
-      "referencia": null,
-      "primerPaso": "En una máquina virtual Linux con una copia del repositorio sin claves reales, conectar Claude Desktop por SSH, lanzar la batería de pruebas completa con una corrección pendiente, cerrar el portátil una hora y revisar al volver qué terminó y dónde se paró.",
-      "esfuerzo": "bajo",
-      "impacto": "Tareas largas que avanzan fuera del horario sin ocupar el portátil y con el código en máquinas propias; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "ssh",
-        "seguridad"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
       "id": "2026-12-14-caso-campana-comentada-por-cliente",
       "titulo": "Propuestas visuales de campaña con la marca del cliente y comentarios sobre el propio diseño",
       "resumen": "Del briefing de una campaña salen en el mismo chat varias propuestas de anuncio con la marca del cliente. El cliente comenta encima del diseño y una persona de Woztell pide a Claude que aplique los cambios, sin pasar versiones por correo.",
@@ -350,38 +214,6 @@
       ],
       "validacion": {
         "validador": "Validador de Woztell",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-12-14-caso-pantallas-chat-componentes-reales",
-      "titulo": "Diseñar las pantallas nuevas del chat con sus componentes reales y pasarlas a código",
-      "resumen": "Las pantallas nuevas se exploran en un lienzo con los componentes reales del producto, en tamaño móvil y escritorio. La versión elegida se programa en la misma herramienta.",
-      "fecha": "2026-12-14",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-12-14-claude-design-integrado"
-      ],
-      "procesoActual": "Valnatir desarrolla y vende su propio chat seguro, una webapp responsive.",
-      "implementacion": "Claude Design ya se puede abrir desde Claude Code. /design-sync publica los componentes del repositorio como sistema de diseño (beta) y /design crea las pantallas en un lienzo que se retoca a mano. Elegida una versión, se pasa a Claude Code para llevarla al código. /design-sync es para sistemas en React y pide una sesión local y Claude Code 2.1.334 o posterior; la primera vez puede tardar horas en un repositorio grande. Los archivos se publican en claude.ai: conviene sincronizar solo la interfaz, nunca el código de cifrado. Por confirmar: si la webapp usa React; si no, se puede crear un sistema solo con colores, tipografía y normas, sin los componentes reales.",
-      "conectores": [],
-      "referencia": null,
-      "primerPaso": "Sincronizar cinco componentes sencillos desde una rama de prueba, pedir tres variantes de una pantalla de ajustes en móvil y escritorio con textos ficticios, y programar una.",
-      "esfuerzo": "medio",
-      "impacto": "Pantallas coherentes con el producto y menos rehacer entre diseño y código; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-design",
-        "claude-code",
-        "frontend"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
         "fecha": null,
         "conforme": null,
         "notas": ""
@@ -736,42 +568,6 @@
       ],
       "validacion": {
         "validador": "Validador de Sagitaz",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-11-23-caso-claude-code-blindado",
-      "titulo": "Blindar Claude Code para desarrollar el chat sin exponer claves ni secretos",
-      "resumen": "Valnatir convierte la guía oficial de seguridad en una configuración propia: Claude Code trabaja aislado, no puede leer claves, solo se conecta a sitios aprobados y pide permiso en lo irreversible.",
-      "fecha": "2026-11-23",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-11-23-guia-seguridad-agentes-codigo"
-      ],
-      "procesoActual": "Valnatir desarrolla un chat con cifrado resistente a computación cuántica y tiene conocimiento técnico para securizar sistemas. Una clave filtrada afectaría a la confianza en el producto. Cómo tiene configurado hoy Claude Code está por confirmar.",
-      "implementacion": "La guía separa controles de juicio y límites fijos. Con ella se prepara una configuración común: sandbox obligatorio, reglas que deniegan leer las rutas de claves, lista cerrada de dominios (con regla aparte para WebFetch, que la lista no cubre) y hooks que bloquean confirmar secretos, también si el hook falla. Piden aprobación humana los cambios en producción y la rotación de credenciales. Después se ataca a propósito: instrucciones ocultas en una dependencia o una web para ver si algo sale. Límites: el sandbox funciona en macOS, Linux y WSL2, no en Windows nativo; SSO, RBAC y la API de auditoría que cita la guía son solo de Enterprise y quedan fuera. Ningún control lo evita todo.",
-      "conectores": [],
-      "referencia": {
-        "empresa": "Stripe",
-        "descripcion": "Ejecuta Claude Code en máquinas virtuales aisladas y desechables, una por tarea, sin acceso a datos ni servicios de producción.",
-        "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
-      },
-      "primerPaso": "En un repositorio de prueba con claves falsas, aplicar la configuración y lanzar cinco intentos de fuga (leer la clave, enviarla fuera, confirmarla en Git…). Anotar cuáles se bloquean y cuáles no.",
-      "esfuerzo": "medio",
-      "impacto": "Menor riesgo de filtrar claves al programar con agentes; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "claude-code",
-        "seguridad",
-        "secretos"
-      ],
-      "validacion": {
-        "validador": "Validador de Valnatir",
         "fecha": null,
         "conforme": null,
         "notas": ""
