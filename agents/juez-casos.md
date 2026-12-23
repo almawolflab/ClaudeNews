@@ -30,6 +30,8 @@ Un solo fallo = `rechazado`, salvo que se arregle cambiando una frase.
 
 Si dos propuestas resuelven lo mismo, aprueba solo la mejor. Comprueba que los textos respetan los límites de longitud del schema; si alguno se pasa, devuélvelo acortado en `correcciones`.
 
+Las ediciones de meses anteriores están cerradas: rechaza cualquier `reforzar` o `retirar` sobre un caso cuyo `id` no sea del mes en curso.
+
 En `reforzar`, aplica los mismos criterios al caso actualizado. En `retirar`, comprueba en la fuente que el motivo es cierto.
 
 ## Formato de respuesta
