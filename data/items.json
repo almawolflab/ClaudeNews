@@ -32,8 +32,8 @@
       "id": "2026-12-22-webinar-tareas-programadas",
       "tipo": "docs",
       "empresas": ["transversal"],
-      "titulo": "Webinar «Scheduled tasks: hand Claude the work you repeat every week»",
-      "resumen": "Sesión en directo el 22 de diciembre de 2026, 10:00–11:00 PT, con Q&A y la colaboración de Andela. Explica qué tareas programar y cuáles dejar en el chat, cinco hábitos para tareas sin supervisión y demos (resumen semanal, vigilancia de la bandeja, parte matinal con datos ficticios). La página no indica planes ni coste.",
+      "titulo": "Webinar: tareas programadas para lo que repites cada semana",
+      "resumen": "Sesión de 60 minutos, ahora bajo demanda con registro. Explica qué tareas programar y cuáles dejar en el chat, cinco hábitos para tareas sin supervisión y demos (resumen semanal, vigilancia de la bandeja, parte matinal con datos ficticios). La página no indica planes ni coste. En inglés.",
       "fecha": "2026-12-22",
       "fuente": {"url": "https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat", "nombre": "Claude · Webinars", "oficial": true},
       "formato": "enlace",
@@ -55,20 +55,6 @@
       "featured": false,
       "estado": "aprobado",
       "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-22", "notas": "Sagitaz: crear o entender servidores MCP como el de Zoho."}
-    },
-    {
-      "id": "2026-12-22-curso-contexto-correcto",
-      "tipo": "docs",
-      "empresas": ["finanzas"],
-      "titulo": "Curso de Claude Academy: darle a Claude el contexto adecuado",
-      "resumen": "Curso gratuito de 11 lecciones (unas 2 h) y cuestionario final. Con la Messages API en Python: enviar PDF e imágenes, Files API, citas, caché de prompts, contar tokens, Message Batches y agentes de tareas largas (compactación en servidor, en beta, y herramienta de memoria). Requiere haber hecho una petición a la API y leer Python.",
-      "fecha": "2026-12-22",
-      "fuente": {"url": "https://academy.claude.com/courses/give-claude-the-right-context", "nombre": "Claude Academy", "oficial": true},
-      "formato": "enlace",
-      "tags": ["formacion", "api", "contexto"],
-      "featured": false,
-      "estado": "aprobado",
-      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-22", "notas": "Finanzas: envío de PDF y documentos a Claude."}
     },
     {
       "id": "2026-12-22-tutorial-ejemplos-en-prompt",
