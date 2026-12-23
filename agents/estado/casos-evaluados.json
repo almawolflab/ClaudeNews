@@ -896,6 +896,98 @@
       ],
       "veredicto": "aprobado",
       "motivo": "Refuerzo: skills MCP en GA y activación por defecto en Team el 21-01-2027."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-11-23-caso-revision-codigo-cifrado",
+      "accion": "retirar",
+      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-11-23-claude-ship",
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-modelo-amenazas-chat",
+      "accion": "retirar",
+      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-inventario-criptografia",
+      "accion": "retirar",
+      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad",
+        "2026-12-08-salvaguardas-criptoanalisis"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-pantallas-chat-componentes-reales",
+      "accion": "retirar",
+      "titulo": "Diseñar las pantallas nuevas del chat con sus componentes reales y pasarlas a código",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-14-claude-design-integrado"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-15-caso-tareas-largas-maquina-propia",
+      "accion": "retirar",
+      "titulo": "Dejar trabajando a Claude Code en una máquina propia del equipo, sin el portátil encendido",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-15-ssh-claude-desktop-disponible"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: supone programar el producto de Valnatir con Claude Code."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-11",
+      "id": "2026-11-23-caso-claude-code-blindado",
+      "accion": "retirar",
+      "titulo": "Blindar Claude Code para desarrollar el chat sin exponer claves ni secretos",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-11-23-guia-seguridad-agentes-codigo"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: supone programar el producto de Valnatir con Claude Code."
     }
   ]
 }
