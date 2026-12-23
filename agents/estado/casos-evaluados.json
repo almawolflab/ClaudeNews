@@ -1,206 +1,151 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-23",
   "ideas": [
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-10-caso-panel-cobros-en-vivo",
-      "accion": "nuevo",
-      "titulo": "Panel de facturación y cobros que cada empresa consulta sin entrar en Zoho Books",
+      "fecha": "2026-12-23",
+      "edicion": "2026-12",
+      "id": "2026-12-07-caso-examen-skills-requisitos",
+      "accion": "reforzar",
+      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
       "empresas": [
-        "finanzas"
+        "sagitaz"
       ],
       "novedadIds": [
-        "2026-11-10-sheets-whiteboards-data"
+        "2026-12-07-guia-agentes-de-idea-a-produccion",
+        "2026-11-11-plugin-ders-dercas",
+        "2026-12-21-claude-opus-sonnet-5-6",
+        "2026-12-23-tutorial-esfuerzo-claude-code"
       ],
       "veredicto": "aprobado",
-      "motivo": "Nace de compartir en vivo sin dar acceso a Zoho Books y encaja con un área que sirve a todo el grupo; se añade quién puede certificar consultas."
+      "motivo": "Los modelos 5.6 dan una primera comparación concreta y el tutorial añade el ajuste del esfuerzo por skill; se recuperan tres pasadas y proyectos reservados."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-24-caso-app-avisos-vencimientos",
+      "fecha": "2026-12-23",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-expediente-proyecto-workdrive",
       "accion": "nuevo",
-      "titulo": "App de escritorio que avisa a Finanzas de facturas vencidas y próximos vencimientos",
+      "titulo": "Revisar y completar en WorkDrive el expediente de cada implantación antes de entregarla",
       "empresas": [
-        "finanzas"
+        "sagitaz"
       ],
       "novedadIds": [
-        "2026-11-24-artifacts-como-apps"
+        "2026-12-18-archivos-conectores"
       ],
       "veredicto": "rechazado",
-      "motivo": "Los recordatorios automáticos de Zoho Books, antes y después del vencimiento, ya lo resuelven sin depender de una app abierta; la propia propuesta deja por confirmar que aporte algo más."
+      "motivo": "Lo central se sostiene sin la novedad y ninguna fuente confirma que el conector de WorkDrive admita las transferencias de archivos nuevas; se puede volver a proponer si se confirma."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-10-caso-mapa-procesos-cliente-vani",
+      "fecha": "2026-12-23",
+      "edicion": "2026-12",
+      "id": "2026-12-21-caso-diagramas-cliente-requisitos",
       "accion": "nuevo",
-      "titulo": "Mapa de procesos del cliente en una pizarra compartida que continúa en Zoho Vani",
+      "titulo": "Contrastar los diagramas y pantallazos del cliente con lo que contó en la reunión de requisitos",
       "empresas": [
         "sagitaz"
       ],
       "novedadIds": [
-        "2026-11-10-sheets-whiteboards-data"
+        "2026-12-21-claude-opus-sonnet-5-6"
       ],
       "veredicto": "rechazado",
-      "motivo": "Si el mapa debe acabar en Vani, es más sencillo dibujarlo allí desde el principio, también con Claude; el paso por Whiteboards añade una cuenta para el cliente y un traspaso cuyo resultado no está documentado."
+      "motivo": "Comparar un diagrama con una transcripción ya se podía hacer con el modelo anterior y queda por confirmar cuánto mejora Opus 5.6 con ese material."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-24-caso-mcp-cliente-con-skills",
-      "accion": "nuevo",
-      "titulo": "Entregar cada CRM a medida con un servidor MCP que enseña a Claude a usarlo",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-24-skills-sobre-mcp"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Obliga a desarrollar, alojar y mantener un servidor por cliente en una empresa que no desarrolla software propio, cuando el conector de Zoho CRM con una skill normal cubre casi lo mismo."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-30-caso-migracion-hilos-por-modulo",
-      "accion": "nuevo",
-      "titulo": "Preparar una migración a Zoho con un hilo de Claude por módulo",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-30-proyectos-beta-team"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "El reparto por módulos con reglas comunes aprovecha la novedad y encaja con las migraciones de Sagitaz; se quita Claude Sheets, que era de adorno, y se corrige cuándo se lee la memoria."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-20-caso-extraer-datos-programa-antiguo",
-      "accion": "nuevo",
-      "titulo": "Sacar datos de un programa de escritorio antiguo que no permite exportar",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-20-computer-use-team-enterprise"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Sin computer use la idea no existe y resuelve un bloqueo real de migración; se aclara que es el último recurso y que en Team se activa para todos."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-24-caso-entregables-a-workdrive",
-      "accion": "nuevo",
-      "titulo": "Guardar los entregables del proyecto en WorkDrive desde la misma conversación",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-24-archivos-apps-conectadas"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Todo depende de que el conector de WorkDrive admita la transferencia de archivos y ninguna fuente consultada lo confirma; se puede volver a proponer si se comprueba."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-24-caso-app-registro-horas",
-      "accion": "nuevo",
-      "titulo": "App de escritorio para registrar horas en Zoho Projects con una frase",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-24-artifacts-como-apps"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Se puede hacer, pero Zoho Projects ya trae temporizador y registro de horas; la app añade instalación, permisos y gasto a algo que hoy es sencillo."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
       "id": "2026-11-24-caso-mcp-whatsapp-clientes",
-      "accion": "nuevo",
+      "accion": "reforzar",
       "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
       "empresas": [
         "woztell"
       ],
       "novedadIds": [
-        "2026-11-24-skills-sobre-mcp"
+        "2026-11-24-skills-sobre-mcp",
+        "2026-12-18-skills-servidores-mcp-ga",
+        "2026-12-22-curso-construir-servidor-mcp"
       ],
       "veredicto": "aprobado",
-      "motivo": "Skills y confirmación previa son el núcleo de la propuesta y encajan con el producto de Woztell; se corrige que distinga frente a otros proveedores, porque Wati ya ofrece un servidor MCP."
+      "motivo": "Refuerzo: el curso de MCP aporta decisiones concretas (no repetir un envío dudoso, separar consultas de envíos) y se aclara que no enseña skills."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-10-caso-flujo-chatbot-en-pizarra",
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-informe-semanal-cliente",
       "accion": "nuevo",
-      "titulo": "Diseñar el flujo de un chatbot con el cliente en una pizarra antes de construirlo",
+      "titulo": "Borrador semanal del estado de cada implantación, escrito para el cliente",
       "empresas": [
-        "woztell"
+        "sagitaz"
       ],
       "novedadIds": [
-        "2026-11-10-sheets-whiteboards-data"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Un chatbot es un flujo con ramas, así que la pizarra y la búsqueda de huecos aportan justo antes de cerrar el alcance, y todas las funciones constan en la ayuda."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-10-caso-plan-campana-pizarra-hoja",
-      "accion": "nuevo",
-      "titulo": "Planificar una campaña de anuncios de la pizarra al calendario de trabajo",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-11-10-sheets-whiteboards-data"
+        "2026-12-22-webinar-tareas-programadas"
       ],
       "veredicto": "rechazado",
-      "motivo": "El paso de la pizarra a la hoja, que da título al caso, no consta en la fuente, y Claude Sheets ya crea ese seguimiento con una sola petición."
+      "motivo": "La ayuda ya describía este uso con herramientas de proyectos; el webinar no añade ninguna función."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-30-caso-mejora-continua-chatbots",
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-pendientes-antes-del-cierre",
       "accion": "nuevo",
-      "titulo": "Revisar las conversaciones de un chatbot para encontrar qué no sabe responder",
+      "titulo": "Lista semanal de lo que falta para cerrar el mes en cada empresa",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-12-22-webinar-tareas-programadas"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "No nace del webinar, Zoho Books ya muestra los movimientos sin clasificar y la ayuda desaconseja tareas programadas con información sensible."
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-vigilar-cambios-whatsapp",
+      "accion": "nuevo",
+      "titulo": "Aviso semanal de los cambios de Meta que afectan a los clientes de WhatsApp",
       "empresas": [
         "woztell"
       ],
       "novedadIds": [
-        "2026-11-30-proyectos-beta-team"
+        "2026-12-22-webinar-tareas-programadas"
       ],
-      "veredicto": "aprobado",
-      "motivo": "El anuncio describe un uso muy parecido y la memoria del proyecto da sentido a las revisiones periódicas; se corrigen el orden de los hilos y la cita de Chatbase."
+      "veredicto": "rechazado",
+      "motivo": "No nace de la novedad: las tareas programadas ya existían y el webinar solo aporta consejos generales."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-23-caso-revision-codigo-cifrado",
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-vigilar-demanda-postcuantica",
       "accion": "nuevo",
-      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "titulo": "Seguimiento semanal de licitaciones y normas que piden comunicaciones seguras o cifrado post-cuántico",
       "empresas": [
         "valnatir"
       ],
       "novedadIds": [
-        "2026-11-23-claude-ship"
+        "2026-12-22-webinar-tareas-programadas"
       ],
-      "veredicto": "aprobado",
-      "motivo": "La política por carpetas encaja con un producto cuyo riesgo está en el cifrado; se añaden tres condiciones sin las que no cumpliría lo prometido: excluir al autor, mantener Code Review y hacer obligatoria la comprobación."
+      "veredicto": "rechazado",
+      "motivo": "La búsqueda periódica ya existía y el webinar no la cambia; lo que aporta frente a los avisos por correo queda por confirmar."
     },
     {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-22",
+      "edicion": "2026-12",
+      "id": "2026-12-22-caso-voz-de-marca-chatbot",
+      "accion": "nuevo",
+      "titulo": "Dar a cada chatbot el tono del cliente con ejemplos de respuestas reales",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-22-tutorial-ejemplos-en-prompt"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Depende de que el bot redacte con Claude y la ayuda pública solo documenta OpenAI; se puede volver a proponer si se confirma un bot con Claude."
+    },
+    {
+      "fecha": "2026-12-21",
       "edicion": "2026-11",
       "id": "2026-11-23-caso-claude-code-blindado",
-      "accion": "nuevo",
+      "accion": "retirar",
       "titulo": "Blindar Claude Code para desarrollar el chat sin exponer claves ni secretos",
       "empresas": [
         "valnatir"
@@ -209,89 +154,61 @@
         "2026-11-23-guia-seguridad-agentes-codigo"
       ],
       "veredicto": "aprobado",
-      "motivo": "Convierte la guía en una configuración comprobable para una empresa que vende seguridad, con funciones disponibles en Team; se añaden dos huecos que la propia guía advierte."
+      "motivo": "Retirado por el sponsor: supone programar el producto de Valnatir con Claude Code."
     },
     {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-21",
       "edicion": "2026-12",
-      "id": "2026-12-15-caso-pruebas-crm-por-voz",
-      "accion": "nuevo",
-      "titulo": "Probar un CRM hablando y que las incidencias queden apuntadas en Zoho Projects",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-15-voz-claude-code"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "La idea se sostiene igual sin la novedad: el modo de voz de Claude ya usa conectores y habla español desde julio. Además, si hay que aprobar en pantalla la creación de tareas, se pierde la ventaja de no parar la prueba."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-15-caso-pruebas-chat-por-voz",
-      "accion": "nuevo",
-      "titulo": "Probar el chat en varios dispositivos y describir los fallos de voz a Claude Code",
+      "id": "2026-11-23-caso-revision-codigo-cifrado",
+      "accion": "reforzar",
+      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
       "empresas": [
         "valnatir"
       ],
       "novedadIds": [
-        "2026-12-15-voz-claude-code"
+        "2026-11-23-claude-ship",
+        "2026-12-18-guia-siete-proyectos-seguridad"
       ],
-      "veredicto": "rechazado",
-      "motivo": "La función existe, pero un fallo visual se explica mejor con una captura y una frase, que Claude Code ya admite. Describirlo de voz es menos preciso y no queda claro qué se gana."
+      "veredicto": "aprobado",
+      "motivo": "Refuerzo: la guía añade una prueba con fallos reales y un registro de excepciones."
     },
     {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-21",
       "edicion": "2026-12",
-      "id": "2026-12-14-caso-campana-comentada-por-cliente",
-      "accion": "nuevo",
-      "titulo": "Propuestas visuales de campaña con la marca del cliente y comentarios sobre el propio diseño",
+      "id": "2026-11-23-caso-revision-codigo-cifrado",
+      "accion": "retirar",
+      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-11-23-claude-ship",
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
+      "accion": "reforzar",
+      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
       "empresas": [
         "woztell"
       ],
       "novedadIds": [
-        "2026-12-14-claude-design-integrado"
+        "2026-11-24-skills-sobre-mcp",
+        "2026-12-18-skills-servidores-mcp-ga"
       ],
       "veredicto": "aprobado",
-      "motivo": "Encaja con las campañas y con Claude Design, que Woztell ya usa, y las funciones están documentadas. Se aclara que el cliente solo comenta y que los cambios los pide una persona de Woztell."
+      "motivo": "Refuerzo: skills MCP en GA y activación por defecto en Team el 21-01-2027."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-14-caso-simulador-flujos-whatsapp",
-      "accion": "nuevo",
-      "titulo": "Biblioteca de simuladores de chatbot de WhatsApp que se copian para cada propuesta",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-12-14-claude-design-integrado",
-        "2026-12-09-explore-artefactos-beta"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Repite en lo esencial el caso publicado «Diseñar el flujo de un chatbot con el cliente en una pizarra antes de construirlo»: acordar el recorrido para evitar cambios después. La novedad de Claude Design es de adorno, porque un artefacto interactivo normal ya permite hacer el simulador."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-14-caso-prototipo-pantallas-zoho",
-      "accion": "nuevo",
-      "titulo": "Prototipo de las pantallas a medida antes de construirlas en Zoho",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-14-claude-design-integrado"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Útil en desarrollos a medida, donde corregir tarde sale caro. Se limita a esas pantallas y se cambia la prueba, porque una ficha o un alta estándar se montan directamente en Zoho."
-    },
-    {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-21",
       "edicion": "2026-12",
       "id": "2026-12-14-caso-pantallas-chat-componentes-reales",
-      "accion": "nuevo",
+      "accion": "retirar",
       "titulo": "Diseñar las pantallas nuevas del chat con sus componentes reales y pasarlas a código",
       "empresas": [
         "valnatir"
@@ -300,408 +217,13 @@
         "2026-12-14-claude-design-integrado"
       ],
       "veredicto": "aprobado",
-      "motivo": "Encaja con la única empresa del grupo que desarrolla su propia interfaz, y la fuente sostiene cada paso. Que la webapp use React es lo primero que hay que confirmar."
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
     },
     {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-09-caso-panel-proyecto-zoho-reutilizable",
-      "accion": "nuevo",
-      "titulo": "Un panel de proyecto con datos vivos de Zoho que cada consultor copia y adapta",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-09-explore-artefactos-beta"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Zoho Projects ya ofrece paneles de proyecto personalizables con elementos vencidos (https://help.zoho.com/portal/en/kb/projects/projects/project-operations/articles/dashboard-projects). La propia propuesta deja por confirmar qué aporta frente a ellos, y ese es justo su valor."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-09-caso-respuestas-consultas-facturas",
-      "accion": "nuevo",
-      "titulo": "Borradores de respuesta en Outlook a las consultas sobre facturas, con el dato de Zoho Books",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-12-09-herramientas-escritura-microsoft-365"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Es viable, pero no nace de la novedad: la activación automática no alcanza a quien aún no tiene el conector, y los borradores en Outlook existen desde julio. Sin la novedad, la idea queda igual."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-09-caso-seguimiento-compartido-adaptable",
-      "accion": "nuevo",
-      "titulo": "Un seguimiento de tareas hecho una vez y adaptado por cada empresa del grupo",
-      "empresas": [
-        "transversal"
-      ],
-      "novedadIds": [
-        "2026-12-09-explore-artefactos-beta"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Repite el ejemplo del anuncio sin un problema concreto del grupo. Añade otro sitio donde apuntar tareas, sin decir qué mejora frente a las herramientas de cada empresa, y depende de que todas compartan organización de Claude."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-08-caso-mapa-tareas-cifrado",
-      "accion": "nuevo",
-      "titulo": "Mapa de qué trabajo de cifrado se puede encargar a Claude y cuál no",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-12-08-salvaguardas-criptoanalisis"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Nace de la novedad y es propia de Valnatir, pero aporta poco: el anuncio ya da el reparto básico y el bloqueo se ve cuando ocurre. Un mapa hecho con diez pruebas caducaría con cada ajuste o cambio de modelo. Basta con leer la novedad y usar /feedback."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-07-caso-banco-pruebas-chatbots",
-      "accion": "nuevo",
-      "titulo": "Banco de pruebas para chatbots de WhatsApp antes de ponerlos en marcha",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-12-07-guia-agentes-de-idea-a-produccion"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Aplica el método de la guía al producto principal de Woztell, con una referencia que hace lo mismo. Cubre la fase previa al lanzamiento, distinta del caso ya publicado sobre conversaciones tras la entrega. Se aclara que compensa en bots con IA."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-25-caso-radiografia-crm-existente",
-      "accion": "nuevo",
-      "titulo": "Radiografía de un Zoho CRM ya en marcha antes de tocarlo",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-25-zoho-mcp-progresivo"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Resuelve lo mismo que «Entender las funciones de un CRM de Zoho heredado antes de tocarlo», que es más concreto y cuya lectura de código sí consta en una guía de Zoho; se aprueba solo ese."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-25-caso-trabajo-sin-facturar",
-      "accion": "nuevo",
-      "titulo": "Detectar trabajo entregado que aún no se ha facturado",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-11-25-zoho-mcp-progresivo"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Zoho ya puede crear la factura al ganar la venta y Zoho Books lista las horas sin facturar; es mejor configurar eso que buscar los olvidos cada mes, y la propuesta deja por confirmar qué cubre ya esa integración."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-16-caso-excel-a-app-creator",
-      "accion": "nuevo",
-      "titulo": "Convertir el Excel con el que trabaja un cliente en una aplicación de Zoho Creator",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-16-video-zoho-creator-mcp"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Zoho Creator ya crea la aplicación al importar el Excel, con un formulario por hoja, campos, relaciones y separación de tablas mezcladas; Claude añade un servidor y consumo de API para un resultado parecido."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-03-caso-revision-mensual-campaigns",
-      "accion": "nuevo",
-      "titulo": "Revisión mensual de las campañas de correo del cliente en Zoho Campaigns",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-03-zoho-campaigns-mcp"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Campaigns ya compara hasta cinco campañas y permite crear esos segmentos; la propuesta deja por confirmar qué aporta frente a sus informes, que es justo su valor, y exige un servidor por cliente."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-03-caso-rescate-whatsapp-no-abren-correo",
-      "accion": "nuevo",
-      "titulo": "Recuperar por WhatsApp a los contactos que ya no abren el correo",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-11-03-zoho-campaigns-mcp"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "El segmento se crea en Campaigns con un filtro, y Campaigns 3.0 ya tiene campañas de WhatsApp propias; Claude aporta poco y queda a mano lo más costoso, que es pasar los contactos al CRM y seleccionarlos."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-30-caso-migracion-hilos-por-modulo",
-      "accion": "reforzar",
-      "titulo": "Preparar una migración a Zoho con un hilo de Claude por módulo",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-30-proyectos-beta-team",
-        "2026-11-25-zoho-mcp-progresivo"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "El servidor progresivo es de adorno: el caso publicado ya lee los módulos y campos de destino con el conector de Zoho CRM, y el cambio añade un servidor que hoy no está activo. Se mantiene el caso tal como está."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-04-caso-funciones-crm-heredado",
-      "accion": "nuevo",
-      "titulo": "Entender las funciones de un CRM de Zoho heredado antes de tocarlo",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-04-zoho-kaizen-271-funciones-ia",
-        "2026-11-25-zoho-mcp-progresivo"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "La guía muestra justo lo que necesita el caso, el nivel de solo lectura evita cambios por error y la referencia de PwC describe un trabajo equivalente con sistemas sin documentación."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-04-caso-funciones-whatsapp-en-zoho",
-      "accion": "nuevo",
-      "titulo": "Programar con Claude los envíos de WhatsApp con condiciones desde el Zoho CRM del cliente",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-12-04-zoho-kaizen-271-funciones-ia"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Los flujos integrados de Woztell ya envían según las condiciones del CRM, que cubren los ejemplos de idioma, estado y consentimiento, y su ayuda ya publica el código para el resto; no compensa el riesgo de enviar mensajes reales por error."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-14-caso-revision-mayor-antes-cierre",
-      "accion": "nuevo",
-      "titulo": "Revisar el libro mayor en Excel antes de cerrar el mes",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-12-14-video-skills-excel-finanzas"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "El vídeo demuestra esta misma revisión, incluida una factura registrada dos veces, y encaja con un área que cierra varias contabilidades; se añade que la auditoría no toca los apuntes y que hay que ver qué avisa ya Zoho Books."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-14-caso-prevision-caja-13-semanas",
-      "accion": "nuevo",
-      "titulo": "Previsión de caja a 13 semanas de cada empresa del grupo en Excel",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-12-14-video-skills-excel-finanzas"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "El vídeo demuestra el caso completo y la ayuda de Zoho Books indica que su previsión parte de operaciones periódicas, así que trabajar con las facturas abiertas sí aporta; se añade el saldo del banco, que faltaba."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-14-caso-campana-comentada-por-cliente",
-      "accion": "reforzar",
-      "titulo": "Propuestas visuales de campaña con la marca del cliente y comentarios sobre el propio diseño",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-12-14-claude-design-integrado",
-        "2026-12-03-video-claude-design-campanas"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "El vídeo aporta un método de trabajo que mejora el caso; se quita la exportación a PNG, que la ayuda oficial no recoge y que también figura en el caso ya publicado, y se aclara que la demostración usa la versión anterior."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-07-caso-conciliacion-periodos-cerrados",
-      "accion": "nuevo",
-      "titulo": "Medir la conciliación con Claude repitiendo periodos que ya están cerrados",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-12-07-guia-agentes-de-idea-a-produccion"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Añade a una conciliación ya en marcha una medida de calidad que sale de la guía, y los periodos cerrados y validados son una buena respuesta de referencia."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-07-caso-examen-skills-requisitos",
-      "accion": "nuevo",
-      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-07-guia-agentes-de-idea-a-produccion",
-        "2026-11-11-plugin-ders-dercas"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "El plugin es lo que se examina y la guía da el método: aporta un control de calidad que no consta hoy y evita que un cambio empeore lo que ya funcionaba."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-07-caso-resumenes-whatsapp-fiables",
-      "accion": "nuevo",
-      "titulo": "Comprobar que los resúmenes de WhatsApp no pierden compromisos con el cliente",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-12-07-guia-agentes-de-idea-a-produccion"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "La fuente lo sostiene, pero repite para la misma empresa, con la misma guía y casi los mismos pasos, el caso publicado 2026-12-07-caso-banco-pruebas-chatbots; cambiar el texto evaluado no basta para un caso aparte."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-07-caso-elegir-que-automatizar",
-      "accion": "nuevo",
-      "titulo": "Elegir qué automatizar a partir de lo que los equipos cuentan de su trabajo",
-      "empresas": [
-        "transversal"
-      ],
-      "novedadIds": [
-        "2026-12-07-guia-agentes-de-idea-a-produccion"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "El filtro sale entero de la guía, sirve igual a todas las empresas y convierte información que ya se recoge en una decisión; exige textos agregados y sin nombres, y eso debe mantenerse."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-04-caso-funciones-desde-requisitos",
-      "accion": "nuevo",
-      "titulo": "Programar las funciones a medida del CRM desde los requisitos aprobados y probarlas con sus criterios",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-04-zoho-kaizen-271-funciones-ia"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Añade la parte de código que la configuración no cubre y no repite el caso del CRM heredado, que trata de entender funciones ya hechas; se quita una afirmación sobre la ayuda de Zoho que no he encontrado en ella."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-30-caso-conciliar-empresas-en-paralelo",
-      "accion": "nuevo",
-      "titulo": "Conciliar varias empresas a la vez, con un hilo de Claude para cada una",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-11-30-proyectos-beta-team"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "El reparto por empresa con reglas comunes nace de la novedad y encaja con quien lleva la contabilidad de varias; si el conector no distingue organizaciones, sigue siendo viable con archivos subidos."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-24-caso-asistente-interno-en-claude",
-      "accion": "nuevo",
-      "titulo": "Consultar el asistente interno desde Claude, con guías incluidas y confirmación antes de guardar",
-      "empresas": [
-        "transversal"
-      ],
-      "novedadIds": [
-        "2026-11-24-skills-sobre-mcp"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Lo central, consultar y añadir datos desde Claude con un servidor MCP propio, ya era posible sin la novedad; las guías y la confirmación son un añadido que no compensa el esfuerzo alto y el riesgo de exponer información de empleados."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-12",
-      "id": "2026-12-14-caso-anuncios-desde-dudas-reales",
-      "accion": "nuevo",
-      "titulo": "Anuncios que responden a las dudas que los clientes plantean por WhatsApp",
-      "empresas": [
-        "woztell"
-      ],
-      "novedadIds": [
-        "2026-12-14-claude-design-integrado"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Agrupar dudas y diseñar un anuncio para cada una ya se podía hacer en dos pasos, y la novedad solo ahorra cambiar de sitio; además, no consta que haya resúmenes de las conversaciones de cada anunciante, que son los que harían falta."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-25-caso-cambios-tras-puesta-en-marcha",
-      "accion": "nuevo",
-      "titulo": "Atender los cambios pequeños tras la puesta en marcha con vista previa y comprobación",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-17-video-zoho-mcp-administradores-crm",
-        "2026-11-25-zoho-mcp-progresivo"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Para cambios pequeños, que un consultor hace en poco tiempo en el propio Zoho, exige dos servidores con permisos distintos, que un propietario los añada a Claude y autenticarse en el CRM de cada cliente: complica algo que hoy es sencillo."
-    },
-    {
-      "fecha": "2026-12-16",
-      "edicion": "2026-11",
-      "id": "2026-11-16-caso-requisitos-a-creator",
-      "accion": "nuevo",
-      "titulo": "Montar en Zoho Creator lo que el análisis de viabilidad deja fuera del CRM",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-11-16-video-zoho-creator-mcp"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "La ayuda oficial se contradice sobre la función de la que depende todo el caso, y el generador con IA de Creator ya parte de un documento y crea también informes y flujos, que por MCP habría que terminar a mano."
-    },
-    {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-21",
       "edicion": "2026-12",
       "id": "2026-12-15-caso-tareas-largas-maquina-propia",
-      "accion": "nuevo",
+      "accion": "retirar",
       "titulo": "Dejar trabajando a Claude Code en una máquina propia del equipo, sin el portátil encendido",
       "empresas": [
         "valnatir"
@@ -710,37 +232,84 @@
         "2026-12-15-ssh-claude-desktop-disponible"
       ],
       "veredicto": "aprobado",
-      "motivo": "Nace de la novedad, declara los límites (seis horas, conectores, secretos copiados) y la prueba es pequeña y sin datos reales."
+      "motivo": "Retirado por el sponsor: supone programar el producto de Valnatir con Claude Code."
     },
     {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-21",
       "edicion": "2026-12",
-      "id": "2026-12-14-caso-accesos-cliente-primera-semana",
+      "id": "2026-12-18-caso-facturas-portales-proveedores",
       "accion": "nuevo",
-      "titulo": "Pedir al cliente en la primera semana los accesos y pruebas que necesita un chatbot con IA",
+      "titulo": "Descargar las facturas de los portales de proveedores que piden un código por correo",
       "empresas": [
-        "woztell"
+        "finanzas"
       ],
       "novedadIds": [
-        "2026-12-14-guia-infraestructura-agentes"
+        "2026-12-18-codigos-verificacion-team"
       ],
       "veredicto": "rechazado",
-      "motivo": "Pedir pronto los accesos de integración es práctica habitual sin la guía, y cinco peticiones fijas caben en una plantilla sin necesidad de una skill."
+      "motivo": "Bajar facturas con el navegador de Cowork ya era posible: la novedad solo ahorra copiar un código que alguien aprueba igualmente; depende de un conector de correo sin confirmar."
     },
     {
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-21",
       "edicion": "2026-12",
-      "id": "2026-12-15-caso-examen-revision-fallos-pasados",
+      "id": "2026-12-18-caso-inventario-criptografia",
       "accion": "nuevo",
-      "titulo": "Comprobar con los fallos ya corregidos qué detecta la revisión automática y ajustar sus reglas",
+      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
       "empresas": [
         "valnatir"
       ],
       "novedadIds": [
-        "2026-12-15-claude-code-seguridad-2-1-348"
+        "2026-12-18-guia-siete-proyectos-seguridad",
+        "2026-12-08-salvaguardas-criptoanalisis"
       ],
-      "veredicto": "rechazado",
-      "motivo": "La novedad base no menciona la función en que se apoya la idea; si se publica una novedad propia podría volver a proponerse corrigiendo los requisitos."
+      "veredicto": "aprobado",
+      "motivo": "Aplica el primer paso de la guía a lo que Valnatir desarrolla."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-inventario-criptografia",
+      "accion": "retirar",
+      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad",
+        "2026-12-08-salvaguardas-criptoanalisis"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-modelo-amenazas-chat",
+      "accion": "nuevo",
+      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Nace de la guía y del plugin, encaja con el chat de Valnatir y se puede probar."
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-modelo-amenazas-chat",
+      "accion": "retirar",
+      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
     },
     {
       "fecha": "2026-12-18",
@@ -792,21 +361,6 @@
     {
       "fecha": "2026-12-18",
       "edicion": "2026-12",
-      "id": "2026-12-17-caso-videotutoriales-crm-editables",
-      "accion": "nuevo",
-      "titulo": "Vídeos cortos de formación sobre el CRM de cada cliente que se corrigen sin volver a grabar",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-17-claude-motion-disponible"
-      ],
-      "veredicto": "rechazado",
-      "motivo": "Corregir sin regrabar no aplica a la parte grabada de pantalla; sin eso es una captura con rótulos."
-    },
-    {
-      "fecha": "2026-12-18",
-      "edicion": "2026-12",
       "id": "2026-12-17-caso-explicador-cifrado-postcuantico",
       "accion": "nuevo",
       "titulo": "Vídeo explicativo animado de cómo protege el chat los mensajes, para quien decide la compra",
@@ -820,165 +374,175 @@
       "motivo": "Idea genérica de vídeo comercial; el tema no cambia cómo se usa la función."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-18",
       "edicion": "2026-12",
-      "id": "2026-12-18-caso-modelo-amenazas-chat",
+      "id": "2026-12-17-caso-videotutoriales-crm-editables",
       "accion": "nuevo",
-      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
+      "titulo": "Vídeos cortos de formación sobre el CRM de cada cliente que se corrigen sin volver a grabar",
       "empresas": [
-        "valnatir"
+        "sagitaz"
       ],
       "novedadIds": [
-        "2026-12-18-guia-siete-proyectos-seguridad"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Nace de la guía y del plugin, encaja con el chat de Valnatir y se puede probar."
-    },
-    {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-12-18-caso-inventario-criptografia",
-      "accion": "nuevo",
-      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
-      "empresas": [
-        "valnatir"
-      ],
-      "novedadIds": [
-        "2026-12-18-guia-siete-proyectos-seguridad",
-        "2026-12-08-salvaguardas-criptoanalisis"
-      ],
-      "veredicto": "aprobado",
-      "motivo": "Aplica el primer paso de la guía a lo que Valnatir desarrolla."
-    },
-    {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-12-18-caso-facturas-portales-proveedores",
-      "accion": "nuevo",
-      "titulo": "Descargar las facturas de los portales de proveedores que piden un código por correo",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-12-18-codigos-verificacion-team"
+        "2026-12-17-claude-motion-disponible"
       ],
       "veredicto": "rechazado",
-      "motivo": "Bajar facturas con el navegador de Cowork ya era posible: la novedad solo ahorra copiar un código que alguien aprueba igualmente; depende de un conector de correo sin confirmar."
+      "motivo": "Corregir sin regrabar no aplica a la parte grabada de pantalla; sin eso es una captura con rótulos."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-17",
       "edicion": "2026-12",
-      "id": "2026-11-23-caso-revision-codigo-cifrado",
-      "accion": "reforzar",
-      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "id": "2026-12-15-caso-examen-revision-fallos-pasados",
+      "accion": "nuevo",
+      "titulo": "Comprobar con los fallos ya corregidos qué detecta la revisión automática y ajustar sus reglas",
       "empresas": [
         "valnatir"
       ],
       "novedadIds": [
-        "2026-11-23-claude-ship",
-        "2026-12-18-guia-siete-proyectos-seguridad"
+        "2026-12-15-claude-code-seguridad-2-1-348"
       ],
-      "veredicto": "aprobado",
-      "motivo": "Refuerzo: la guía añade una prueba con fallos reales y un registro de excepciones."
+      "veredicto": "rechazado",
+      "motivo": "La novedad base no menciona la función en que se apoya la idea; si se publica una novedad propia podría volver a proponerse corrigiendo los requisitos."
     },
     {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
-      "accion": "reforzar",
-      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-03-caso-rescate-whatsapp-no-abren-correo",
+      "accion": "nuevo",
+      "titulo": "Recuperar por WhatsApp a los contactos que ya no abren el correo",
       "empresas": [
         "woztell"
       ],
       "novedadIds": [
-        "2026-11-24-skills-sobre-mcp",
-        "2026-12-18-skills-servidores-mcp-ga"
+        "2026-11-03-zoho-campaigns-mcp"
       ],
-      "veredicto": "aprobado",
-      "motivo": "Refuerzo: skills MCP en GA y activación por defecto en Team el 21-01-2027."
+      "veredicto": "rechazado",
+      "motivo": "El segmento se crea en Campaigns con un filtro, y Campaigns 3.0 ya tiene campañas de WhatsApp propias; Claude aporta poco y queda a mano lo más costoso, que es pasar los contactos al CRM y seleccionarlos."
     },
     {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-11-23-caso-revision-codigo-cifrado",
-      "accion": "retirar",
-      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-03-caso-revision-mensual-campaigns",
+      "accion": "nuevo",
+      "titulo": "Revisión mensual de las campañas de correo del cliente en Zoho Campaigns",
       "empresas": [
-        "valnatir"
+        "sagitaz"
       ],
       "novedadIds": [
-        "2026-11-23-claude-ship",
-        "2026-12-18-guia-siete-proyectos-seguridad"
+        "2026-11-03-zoho-campaigns-mcp"
       ],
-      "veredicto": "aprobado",
-      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+      "veredicto": "rechazado",
+      "motivo": "Campaigns ya compara hasta cinco campañas y permite crear esos segmentos; la propuesta deja por confirmar qué aporta frente a sus informes, que es justo su valor, y exige un servidor por cliente."
     },
     {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-12-18-caso-modelo-amenazas-chat",
-      "accion": "retirar",
-      "titulo": "Modelo de amenazas del chat guardado en el repositorio y puesto al día en cada cambio",
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-10-caso-flujo-chatbot-en-pizarra",
+      "accion": "nuevo",
+      "titulo": "Diseñar el flujo de un chatbot con el cliente en una pizarra antes de construirlo",
       "empresas": [
-        "valnatir"
+        "woztell"
       ],
       "novedadIds": [
-        "2026-12-18-guia-siete-proyectos-seguridad"
+        "2026-11-10-sheets-whiteboards-data"
       ],
       "veredicto": "aprobado",
-      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+      "motivo": "Un chatbot es un flujo con ramas, así que la pizarra y la búsqueda de huecos aportan justo antes de cerrar el alcance, y todas las funciones constan en la ayuda."
     },
     {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-12-18-caso-inventario-criptografia",
-      "accion": "retirar",
-      "titulo": "Inventario de toda la criptografía del chat y de sus proveedores, mantenido con Claude Code",
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-10-caso-mapa-procesos-cliente-vani",
+      "accion": "nuevo",
+      "titulo": "Mapa de procesos del cliente en una pizarra compartida que continúa en Zoho Vani",
       "empresas": [
-        "valnatir"
+        "sagitaz"
       ],
       "novedadIds": [
-        "2026-12-18-guia-siete-proyectos-seguridad",
-        "2026-12-08-salvaguardas-criptoanalisis"
+        "2026-11-10-sheets-whiteboards-data"
       ],
-      "veredicto": "aprobado",
-      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+      "veredicto": "rechazado",
+      "motivo": "Si el mapa debe acabar en Vani, es más sencillo dibujarlo allí desde el principio, también con Claude; el paso por Whiteboards añade una cuenta para el cliente y un traspaso cuyo resultado no está documentado."
     },
     {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-12-14-caso-pantallas-chat-componentes-reales",
-      "accion": "retirar",
-      "titulo": "Diseñar las pantallas nuevas del chat con sus componentes reales y pasarlas a código",
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-10-caso-panel-cobros-en-vivo",
+      "accion": "nuevo",
+      "titulo": "Panel de facturación y cobros que cada empresa consulta sin entrar en Zoho Books",
       "empresas": [
-        "valnatir"
+        "finanzas"
       ],
       "novedadIds": [
-        "2026-12-14-claude-design-integrado"
+        "2026-11-10-sheets-whiteboards-data"
       ],
       "veredicto": "aprobado",
-      "motivo": "Retirado por el sponsor: toca el producto que vende la empresa."
+      "motivo": "Nace de compartir en vivo sin dar acceso a Zoho Books y encaja con un área que sirve a todo el grupo; se añade quién puede certificar consultas."
     },
     {
-      "fecha": "2026-12-21",
-      "edicion": "2026-12",
-      "id": "2026-12-15-caso-tareas-largas-maquina-propia",
-      "accion": "retirar",
-      "titulo": "Dejar trabajando a Claude Code en una máquina propia del equipo, sin el portátil encendido",
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-10-caso-plan-campana-pizarra-hoja",
+      "accion": "nuevo",
+      "titulo": "Planificar una campaña de anuncios de la pizarra al calendario de trabajo",
       "empresas": [
-        "valnatir"
+        "woztell"
       ],
       "novedadIds": [
-        "2026-12-15-ssh-claude-desktop-disponible"
+        "2026-11-10-sheets-whiteboards-data"
       ],
-      "veredicto": "aprobado",
-      "motivo": "Retirado por el sponsor: supone programar el producto de Valnatir con Claude Code."
+      "veredicto": "rechazado",
+      "motivo": "El paso de la pizarra a la hoja, que da título al caso, no consta en la fuente, y Claude Sheets ya crea ese seguimiento con una sola petición."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-16-caso-excel-a-app-creator",
+      "accion": "nuevo",
+      "titulo": "Convertir el Excel con el que trabaja un cliente en una aplicación de Zoho Creator",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-16-video-zoho-creator-mcp"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Zoho Creator ya crea la aplicación al importar el Excel, con un formulario por hoja, campos, relaciones y separación de tablas mezcladas; Claude añade un servidor y consumo de API para un resultado parecido."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-16-caso-requisitos-a-creator",
+      "accion": "nuevo",
+      "titulo": "Montar en Zoho Creator lo que el análisis de viabilidad deja fuera del CRM",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-16-video-zoho-creator-mcp"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "La ayuda oficial se contradice sobre la función de la que depende todo el caso, y el generador con IA de Creator ya parte de un documento y crea también informes y flujos, que por MCP habría que terminar a mano."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-20-caso-extraer-datos-programa-antiguo",
+      "accion": "nuevo",
+      "titulo": "Sacar datos de un programa de escritorio antiguo que no permite exportar",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-20-computer-use-team-enterprise"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Sin computer use la idea no existe y resuelve un bloqueo real de migración; se aclara que es el último recurso y que en Team se activa para todos."
+    },
+    {
+      "fecha": "2026-12-16",
       "edicion": "2026-11",
       "id": "2026-11-23-caso-claude-code-blindado",
-      "accion": "retirar",
+      "accion": "nuevo",
       "titulo": "Blindar Claude Code para desarrollar el chat sin exponer claves ni secretos",
       "empresas": [
         "valnatir"
@@ -987,7 +551,583 @@
         "2026-11-23-guia-seguridad-agentes-codigo"
       ],
       "veredicto": "aprobado",
-      "motivo": "Retirado por el sponsor: supone programar el producto de Valnatir con Claude Code."
+      "motivo": "Convierte la guía en una configuración comprobable para una empresa que vende seguridad, con funciones disponibles en Team; se añaden dos huecos que la propia guía advierte."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-23-caso-revision-codigo-cifrado",
+      "accion": "nuevo",
+      "titulo": "Revisión automática del chat seguro, con personas obligatorias en el código de cifrado",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-11-23-claude-ship"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "La política por carpetas encaja con un producto cuyo riesgo está en el cifrado; se añaden tres condiciones sin las que no cumpliría lo prometido: excluir al autor, mantener Code Review y hacer obligatoria la comprobación."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-24-caso-app-avisos-vencimientos",
+      "accion": "nuevo",
+      "titulo": "App de escritorio que avisa a Finanzas de facturas vencidas y próximos vencimientos",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-11-24-artifacts-como-apps"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Los recordatorios automáticos de Zoho Books, antes y después del vencimiento, ya lo resuelven sin depender de una app abierta; la propia propuesta deja por confirmar que aporte algo más."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-24-caso-app-registro-horas",
+      "accion": "nuevo",
+      "titulo": "App de escritorio para registrar horas en Zoho Projects con una frase",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-24-artifacts-como-apps"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Se puede hacer, pero Zoho Projects ya trae temporizador y registro de horas; la app añade instalación, permisos y gasto a algo que hoy es sencillo."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-24-caso-asistente-interno-en-claude",
+      "accion": "nuevo",
+      "titulo": "Consultar el asistente interno desde Claude, con guías incluidas y confirmación antes de guardar",
+      "empresas": [
+        "transversal"
+      ],
+      "novedadIds": [
+        "2026-11-24-skills-sobre-mcp"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Lo central, consultar y añadir datos desde Claude con un servidor MCP propio, ya era posible sin la novedad; las guías y la confirmación son un añadido que no compensa el esfuerzo alto y el riesgo de exponer información de empleados."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-24-caso-entregables-a-workdrive",
+      "accion": "nuevo",
+      "titulo": "Guardar los entregables del proyecto en WorkDrive desde la misma conversación",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-24-archivos-apps-conectadas"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Todo depende de que el conector de WorkDrive admita la transferencia de archivos y ninguna fuente consultada lo confirma; se puede volver a proponer si se comprueba."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-24-caso-mcp-cliente-con-skills",
+      "accion": "nuevo",
+      "titulo": "Entregar cada CRM a medida con un servidor MCP que enseña a Claude a usarlo",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-24-skills-sobre-mcp"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Obliga a desarrollar, alojar y mantener un servidor por cliente en una empresa que no desarrolla software propio, cuando el conector de Zoho CRM con una skill normal cubre casi lo mismo."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
+      "accion": "nuevo",
+      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-11-24-skills-sobre-mcp"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Skills y confirmación previa son el núcleo de la propuesta y encajan con el producto de Woztell; se corrige que distinga frente a otros proveedores, porque Wati ya ofrece un servidor MCP."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-25-caso-cambios-tras-puesta-en-marcha",
+      "accion": "nuevo",
+      "titulo": "Atender los cambios pequeños tras la puesta en marcha con vista previa y comprobación",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-17-video-zoho-mcp-administradores-crm",
+        "2026-11-25-zoho-mcp-progresivo"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Para cambios pequeños, que un consultor hace en poco tiempo en el propio Zoho, exige dos servidores con permisos distintos, que un propietario los añada a Claude y autenticarse en el CRM de cada cliente: complica algo que hoy es sencillo."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-25-caso-radiografia-crm-existente",
+      "accion": "nuevo",
+      "titulo": "Radiografía de un Zoho CRM ya en marcha antes de tocarlo",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-25-zoho-mcp-progresivo"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Resuelve lo mismo que «Entender las funciones de un CRM de Zoho heredado antes de tocarlo», que es más concreto y cuya lectura de código sí consta en una guía de Zoho; se aprueba solo ese."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-25-caso-trabajo-sin-facturar",
+      "accion": "nuevo",
+      "titulo": "Detectar trabajo entregado que aún no se ha facturado",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-11-25-zoho-mcp-progresivo"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Zoho ya puede crear la factura al ganar la venta y Zoho Books lista las horas sin facturar; es mejor configurar eso que buscar los olvidos cada mes, y la propuesta deja por confirmar qué cubre ya esa integración."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-30-caso-conciliar-empresas-en-paralelo",
+      "accion": "nuevo",
+      "titulo": "Conciliar varias empresas a la vez, con un hilo de Claude para cada una",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-11-30-proyectos-beta-team"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El reparto por empresa con reglas comunes nace de la novedad y encaja con quien lleva la contabilidad de varias; si el conector no distingue organizaciones, sigue siendo viable con archivos subidos."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-30-caso-mejora-continua-chatbots",
+      "accion": "nuevo",
+      "titulo": "Revisar las conversaciones de un chatbot para encontrar qué no sabe responder",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-11-30-proyectos-beta-team"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El anuncio describe un uso muy parecido y la memoria del proyecto da sentido a las revisiones periódicas; se corrigen el orden de los hilos y la cita de Chatbase."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-30-caso-migracion-hilos-por-modulo",
+      "accion": "nuevo",
+      "titulo": "Preparar una migración a Zoho con un hilo de Claude por módulo",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-30-proyectos-beta-team"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El reparto por módulos con reglas comunes aprovecha la novedad y encaja con las migraciones de Sagitaz; se quita Claude Sheets, que era de adorno, y se corrige cuándo se lee la memoria."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-11",
+      "id": "2026-11-30-caso-migracion-hilos-por-modulo",
+      "accion": "reforzar",
+      "titulo": "Preparar una migración a Zoho con un hilo de Claude por módulo",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-11-30-proyectos-beta-team",
+        "2026-11-25-zoho-mcp-progresivo"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "El servidor progresivo es de adorno: el caso publicado ya lee los módulos y campos de destino con el conector de Zoho CRM, y el cambio añade un servidor que hoy no está activo. Se mantiene el caso tal como está."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-04-caso-funciones-crm-heredado",
+      "accion": "nuevo",
+      "titulo": "Entender las funciones de un CRM de Zoho heredado antes de tocarlo",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-04-zoho-kaizen-271-funciones-ia",
+        "2026-11-25-zoho-mcp-progresivo"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "La guía muestra justo lo que necesita el caso, el nivel de solo lectura evita cambios por error y la referencia de PwC describe un trabajo equivalente con sistemas sin documentación."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-04-caso-funciones-desde-requisitos",
+      "accion": "nuevo",
+      "titulo": "Programar las funciones a medida del CRM desde los requisitos aprobados y probarlas con sus criterios",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-04-zoho-kaizen-271-funciones-ia"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Añade la parte de código que la configuración no cubre y no repite el caso del CRM heredado, que trata de entender funciones ya hechas; se quita una afirmación sobre la ayuda de Zoho que no he encontrado en ella."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-04-caso-funciones-whatsapp-en-zoho",
+      "accion": "nuevo",
+      "titulo": "Programar con Claude los envíos de WhatsApp con condiciones desde el Zoho CRM del cliente",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-04-zoho-kaizen-271-funciones-ia"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Los flujos integrados de Woztell ya envían según las condiciones del CRM, que cubren los ejemplos de idioma, estado y consentimiento, y su ayuda ya publica el código para el resto; no compensa el riesgo de enviar mensajes reales por error."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-07-caso-banco-pruebas-chatbots",
+      "accion": "nuevo",
+      "titulo": "Banco de pruebas para chatbots de WhatsApp antes de ponerlos en marcha",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-07-guia-agentes-de-idea-a-produccion"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Aplica el método de la guía al producto principal de Woztell, con una referencia que hace lo mismo. Cubre la fase previa al lanzamiento, distinta del caso ya publicado sobre conversaciones tras la entrega. Se aclara que compensa en bots con IA."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-07-caso-conciliacion-periodos-cerrados",
+      "accion": "nuevo",
+      "titulo": "Medir la conciliación con Claude repitiendo periodos que ya están cerrados",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-12-07-guia-agentes-de-idea-a-produccion"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Añade a una conciliación ya en marcha una medida de calidad que sale de la guía, y los periodos cerrados y validados son una buena respuesta de referencia."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-07-caso-elegir-que-automatizar",
+      "accion": "nuevo",
+      "titulo": "Elegir qué automatizar a partir de lo que los equipos cuentan de su trabajo",
+      "empresas": [
+        "transversal"
+      ],
+      "novedadIds": [
+        "2026-12-07-guia-agentes-de-idea-a-produccion"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El filtro sale entero de la guía, sirve igual a todas las empresas y convierte información que ya se recoge en una decisión; exige textos agregados y sin nombres, y eso debe mantenerse."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-07-caso-examen-skills-requisitos",
+      "accion": "nuevo",
+      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-07-guia-agentes-de-idea-a-produccion",
+        "2026-11-11-plugin-ders-dercas"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El plugin es lo que se examina y la guía da el método: aporta un control de calidad que no consta hoy y evita que un cambio empeore lo que ya funcionaba."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-07-caso-resumenes-whatsapp-fiables",
+      "accion": "nuevo",
+      "titulo": "Comprobar que los resúmenes de WhatsApp no pierden compromisos con el cliente",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-07-guia-agentes-de-idea-a-produccion"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "La fuente lo sostiene, pero repite para la misma empresa, con la misma guía y casi los mismos pasos, el caso publicado 2026-12-07-caso-banco-pruebas-chatbots; cambiar el texto evaluado no basta para un caso aparte."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-08-caso-mapa-tareas-cifrado",
+      "accion": "nuevo",
+      "titulo": "Mapa de qué trabajo de cifrado se puede encargar a Claude y cuál no",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-08-salvaguardas-criptoanalisis"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Nace de la novedad y es propia de Valnatir, pero aporta poco: el anuncio ya da el reparto básico y el bloqueo se ve cuando ocurre. Un mapa hecho con diez pruebas caducaría con cada ajuste o cambio de modelo. Basta con leer la novedad y usar /feedback."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-09-caso-panel-proyecto-zoho-reutilizable",
+      "accion": "nuevo",
+      "titulo": "Un panel de proyecto con datos vivos de Zoho que cada consultor copia y adapta",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-09-explore-artefactos-beta"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Zoho Projects ya ofrece paneles de proyecto personalizables con elementos vencidos (https://help.zoho.com/portal/en/kb/projects/projects/project-operations/articles/dashboard-projects). La propia propuesta deja por confirmar qué aporta frente a ellos, y ese es justo su valor."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-09-caso-respuestas-consultas-facturas",
+      "accion": "nuevo",
+      "titulo": "Borradores de respuesta en Outlook a las consultas sobre facturas, con el dato de Zoho Books",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-12-09-herramientas-escritura-microsoft-365"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Es viable, pero no nace de la novedad: la activación automática no alcanza a quien aún no tiene el conector, y los borradores en Outlook existen desde julio. Sin la novedad, la idea queda igual."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-09-caso-seguimiento-compartido-adaptable",
+      "accion": "nuevo",
+      "titulo": "Un seguimiento de tareas hecho una vez y adaptado por cada empresa del grupo",
+      "empresas": [
+        "transversal"
+      ],
+      "novedadIds": [
+        "2026-12-09-explore-artefactos-beta"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Repite el ejemplo del anuncio sin un problema concreto del grupo. Añade otro sitio donde apuntar tareas, sin decir qué mejora frente a las herramientas de cada empresa, y depende de que todas compartan organización de Claude."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-accesos-cliente-primera-semana",
+      "accion": "nuevo",
+      "titulo": "Pedir al cliente en la primera semana los accesos y pruebas que necesita un chatbot con IA",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-14-guia-infraestructura-agentes"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Pedir pronto los accesos de integración es práctica habitual sin la guía, y cinco peticiones fijas caben en una plantilla sin necesidad de una skill."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-anuncios-desde-dudas-reales",
+      "accion": "nuevo",
+      "titulo": "Anuncios que responden a las dudas que los clientes plantean por WhatsApp",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-14-claude-design-integrado"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Agrupar dudas y diseñar un anuncio para cada una ya se podía hacer en dos pasos, y la novedad solo ahorra cambiar de sitio; además, no consta que haya resúmenes de las conversaciones de cada anunciante, que son los que harían falta."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-campana-comentada-por-cliente",
+      "accion": "nuevo",
+      "titulo": "Propuestas visuales de campaña con la marca del cliente y comentarios sobre el propio diseño",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-14-claude-design-integrado"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Encaja con las campañas y con Claude Design, que Woztell ya usa, y las funciones están documentadas. Se aclara que el cliente solo comenta y que los cambios los pide una persona de Woztell."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-campana-comentada-por-cliente",
+      "accion": "reforzar",
+      "titulo": "Propuestas visuales de campaña con la marca del cliente y comentarios sobre el propio diseño",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-14-claude-design-integrado",
+        "2026-12-03-video-claude-design-campanas"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El vídeo aporta un método de trabajo que mejora el caso; se quita la exportación a PNG, que la ayuda oficial no recoge y que también figura en el caso ya publicado, y se aclara que la demostración usa la versión anterior."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-pantallas-chat-componentes-reales",
+      "accion": "nuevo",
+      "titulo": "Diseñar las pantallas nuevas del chat con sus componentes reales y pasarlas a código",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-14-claude-design-integrado"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Encaja con la única empresa del grupo que desarrolla su propia interfaz, y la fuente sostiene cada paso. Que la webapp use React es lo primero que hay que confirmar."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-prevision-caja-13-semanas",
+      "accion": "nuevo",
+      "titulo": "Previsión de caja a 13 semanas de cada empresa del grupo en Excel",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-12-14-video-skills-excel-finanzas"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El vídeo demuestra el caso completo y la ayuda de Zoho Books indica que su previsión parte de operaciones periódicas, así que trabajar con las facturas abiertas sí aporta; se añade el saldo del banco, que faltaba."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-prototipo-pantallas-zoho",
+      "accion": "nuevo",
+      "titulo": "Prototipo de las pantallas a medida antes de construirlas en Zoho",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-14-claude-design-integrado"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Útil en desarrollos a medida, donde corregir tarde sale caro. Se limita a esas pantallas y se cambia la prueba, porque una ficha o un alta estándar se montan directamente en Zoho."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-revision-mayor-antes-cierre",
+      "accion": "nuevo",
+      "titulo": "Revisar el libro mayor en Excel antes de cerrar el mes",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-12-14-video-skills-excel-finanzas"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "El vídeo demuestra esta misma revisión, incluida una factura registrada dos veces, y encaja con un área que cierra varias contabilidades; se añade que la auditoría no toca los apuntes y que hay que ver qué avisa ya Zoho Books."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-14-caso-simulador-flujos-whatsapp",
+      "accion": "nuevo",
+      "titulo": "Biblioteca de simuladores de chatbot de WhatsApp que se copian para cada propuesta",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-14-claude-design-integrado",
+        "2026-12-09-explore-artefactos-beta"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Repite en lo esencial el caso publicado «Diseñar el flujo de un chatbot con el cliente en una pizarra antes de construirlo»: acordar el recorrido para evitar cambios después. La novedad de Claude Design es de adorno, porque un artefacto interactivo normal ya permite hacer el simulador."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-15-caso-pruebas-chat-por-voz",
+      "accion": "nuevo",
+      "titulo": "Probar el chat en varios dispositivos y describir los fallos de voz a Claude Code",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-15-voz-claude-code"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "La función existe, pero un fallo visual se explica mejor con una captura y una frase, que Claude Code ya admite. Describirlo de voz es menos preciso y no queda claro qué se gana."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-15-caso-pruebas-crm-por-voz",
+      "accion": "nuevo",
+      "titulo": "Probar un CRM hablando y que las incidencias queden apuntadas en Zoho Projects",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-15-voz-claude-code"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "La idea se sostiene igual sin la novedad: el modo de voz de Claude ya usa conectores y habla español desde julio. Además, si hay que aprobar en pantalla la creación de tareas, se pierde la ventaja de no parar la prueba."
+    },
+    {
+      "fecha": "2026-12-16",
+      "edicion": "2026-12",
+      "id": "2026-12-15-caso-tareas-largas-maquina-propia",
+      "accion": "nuevo",
+      "titulo": "Dejar trabajando a Claude Code en una máquina propia del equipo, sin el portátil encendido",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-15-ssh-claude-desktop-disponible"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Nace de la novedad, declara los límites (seis horas, conectores, secretos copiados) y la prueba es pequeña y sin datos reales."
     }
   ]
 }

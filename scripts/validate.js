@@ -284,6 +284,9 @@ if (fs.existsSync(casosPath) && casoSchema) {
       for (const n of c.novedadIds || [])
         if (!novedades.has(n)) errors.push(`${w} (${c.id}) → la novedad base "${n}" no está en data/items.json`);
       if (c.referencia?.url) urls.push({ url: c.referencia.url, where: `${w} (${c.id})` });
+      // Una edición cerrada no se toca: reforzar un caso no puede pasarlo a otro mes.
+      if (c.fecha && c.id.slice(0, 7) !== c.fecha.slice(0, 7))
+        errors.push(`${w} (${c.id}) → la fecha ${c.fecha} es de otro mes que el id: un caso no cambia de edición`);
       if (c.fecha && eds.length && !eds.some((e) => c.fecha >= e.desde && (!e.hasta || c.fecha <= e.hasta)))
         warnings.push(`${w} (${c.id}): la fecha ${c.fecha} no cae en ninguna edición; no se mostrará`);
       if (exclusiones) {

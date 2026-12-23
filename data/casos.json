@@ -1,82 +1,39 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-23",
   "conectoresActivos": [
     "zoho"
   ],
   "casos": [
     {
-      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
-      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
-      "resumen": "Woztell ofrece a sus clientes un conector propio con skills de buenas prácticas: redactar plantillas, preparar un envío o revisar una automatización. Antes de enviar nada, el servidor pide confirmación.",
-      "fecha": "2026-12-18",
+      "id": "2026-12-07-caso-examen-skills-requisitos",
+      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
+      "resumen": "Con proyectos terminados y anonimizados se prepara un examen para el plugin de requisitos: qué debía detectar y qué no podía inventar. Se pasa antes de cada cambio de las skills y al llegar un modelo nuevo, como Opus 5.6 o Sonnet 5.6, para decidir con qué modelo y esfuerzo trabaja cada skill.",
+      "fecha": "2026-12-23",
       "empresas": [
-        "woztell"
+        "sagitaz"
       ],
       "novedadIds": [
-        "2026-11-24-skills-sobre-mcp",
-        "2026-12-18-skills-servidores-mcp-ga"
+        "2026-12-07-guia-agentes-de-idea-a-produccion",
+        "2026-11-11-plugin-ders-dercas",
+        "2026-12-21-claude-opus-sonnet-5-6",
+        "2026-12-23-tutorial-esfuerzo-claude-code"
       ],
-      "procesoActual": "Woztell es proveedor oficial de la API de WhatsApp Business y vende chatbots, automatizaciones y soluciones de atención y venta, en proyectos o paquetes cerrados. No consta que tenga hoy un conector para Claude.",
-      "implementacion": "El servidor expone acciones sobre la API de WhatsApp y entrega skills (cómo escribir una plantilla o preparar un envío) que se actualizan sin que el cliente instale nada. Desde el 18 de diciembre las skills de MCP ya no son beta: en Pro, Max y Ultra están activas y en Team y Enterprise se activan por defecto el 21 de enero de 2027, salvo que un Owner las mantenga apagadas. Si el conector entra en el Directorio, Anthropic escanea cada versión de las skills antes de cargarlas. Con elicitation, pide confirmación antes de un envío. Límites: 100 skills por servidor. Otros proveedores, como Wati, ya tienen servidor. Por confirmar: alojamiento, permisos y demanda. Hoy no activo.",
-      "conectores": [
-        "woztell"
-      ],
-      "referencia": {
-        "empresa": "Shopify",
-        "descripcion": "Publica skills en su servidor MCP para que Claude ayude a diseñar y actualizar la tienda de un comerciante de principio a fin.",
-        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
-      },
-      "primerPaso": "Con un número de prueba y contactos ficticios, montar un servidor con una herramienta de plantillas, una skill de redacción y una confirmación previa al envío. Enseñarlo a dos personas del equipo.",
-      "esfuerzo": "alto",
-      "impacto": "Un producto nuevo para los clientes de Woztell que ya usan Claude, con control antes de cada envío; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "mcp",
-        "whatsapp",
-        "producto"
-      ],
-      "validacion": {
-        "validador": "Validador de Woztell",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
-      "id": "2026-11-10-caso-panel-cobros-en-vivo",
-      "titulo": "Panel de facturación y cobros que cada empresa consulta sin entrar en Zoho Books",
-      "resumen": "Finanzas crea con Claude Data un panel por empresa con lo facturado, lo cobrado y lo vencido, y lo comparte en vivo con quien la dirige. Esa persona ve cifras recientes sin acceso a Zoho Books y sin pedir un informe.",
-      "fecha": "2026-12-17",
-      "empresas": [
-        "finanzas"
-      ],
-      "novedadIds": [
-        "2026-11-10-sheets-whiteboards-data",
-        "2026-12-17-claude-data-consultas-certificadas"
-      ],
-      "procesoActual": "Finanzas lleva la contabilidad de todo el grupo, incluidas facturación y cobros, con Zoho Books y Excel. Cómo y cada cuánto informa hoy a cada empresa está por confirmar.",
-      "implementacion": "Claude Data crea el panel con las facturas y los pagos que lee el conector de Zoho Books. Las consultas certificadas y el compartir en vivo ya no son beta y en Team vienen activados. Los compañeros ven los resultados con la conexión de Finanzas, sin acceso al origen, pero ven todo lo que devuelve la consulta y pueden cambiar sus parámetros: un panel por empresa, con la empresa fija en la consulta y no como parámetro. Certifica quien gestiona el marketplace (por defecto, un propietario). Se actualiza al abrirlo y se pausa si quien lo comparte pasa 90 días sin abrirlo. Por confirmar: que Claude Data lea bien Zoho Books (la ayuda no cita Zoho).",
-      "conectores": [
-        "zoho"
-      ],
-      "referencia": {
-        "empresa": "Anthropic",
-        "descripcion": "Los analistas de su equipo de finanzas y estrategia crean con Claude paneles interactivos de previsión sin escribir SQL ni depender de ingeniería.",
-        "url": "https://claude.com/blog/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers"
-      },
-      "primerPaso": "Crear una organización de prueba en Zoho Books con unas 20 facturas ficticias, montar un panel con tres cifras certificadas y compartirlo en vivo con una persona sin acceso a Books. Comprobar que las cifras cuadran y qué ve al cambiar los parámetros de la consulta.",
+      "procesoActual": "Sagitaz implanta la Suite Zoho y sus consultores disponen de un plugin propio para los documentos de requisitos. Cómo se prueban hoy los cambios del plugin está por confirmar.",
+      "implementacion": "La guía aporta el método: de cada proyecto se guardan transcripción, documentos aprobados y correcciones, y la rúbrica de los consultores mide requisitos olvidados, inventados o dados por viables sin serlo. Algunos se reservan para no ajustar las skills solo al examen. Con los modelos 5.6 se pasa el mismo examen al modelo anterior y al nuevo. El tutorial dice cómo ajustar: empezar en el esfuerzo por defecto, cambiar un nivel cada vez y anotar el consumo. En Claude Code se fija en cada skill. Claude puntúa y una persona revisa una muestra. Límites: cada pasada gasta uso y hace falta permiso para usar material de clientes. Por confirmar: cuántos proyectos conservan todo el recorrido.",
+      "conectores": [],
+      "referencia": null,
+      "primerPaso": "Escribir dos transcripciones ficticias con diez requisitos, dos contradicciones y una petición inviable en cada una. En Claude Code, pasar una skill del plugin tres veces con Opus 5.5 y tres con Opus 5.6, ambos en el esfuerzo por defecto, y comparar aciertos y consumo con la lista correcta de un consultor.",
       "esfuerzo": "medio",
-      "impacto": "Menos informes a petición y una sola versión de las cifras de cobro para cada empresa; por validar.",
+      "impacto": "Cambios de skills y de modelo decididos con pruebas, sin empeorar lo que ya funcionaba; por validar.",
       "estado": "idea",
       "origen": "ideador-v2",
       "tags": [
-        "claude-data",
-        "cobros",
-        "paneles"
+        "skills",
+        "evaluacion",
+        "requisitos"
       ],
       "validacion": {
-        "validador": "Validador de Finanzas",
+        "validador": "Validador de Sagitaz",
         "fecha": null,
         "conforme": null,
         "notas": ""
@@ -354,39 +311,6 @@
       }
     },
     {
-      "id": "2026-12-07-caso-examen-skills-requisitos",
-      "titulo": "Examinar las skills de requisitos con proyectos ya entregados antes de cada cambio",
-      "resumen": "Con proyectos terminados y anonimizados se prepara un examen para el plugin de requisitos: qué debía detectar y qué no podía inventar. Cada cambio de las skills o del modelo se prueba con él antes de que llegue a los consultores.",
-      "fecha": "2026-12-07",
-      "empresas": [
-        "sagitaz"
-      ],
-      "novedadIds": [
-        "2026-12-07-guia-agentes-de-idea-a-produccion",
-        "2026-11-11-plugin-ders-dercas"
-      ],
-      "procesoActual": "Sagitaz implanta la Suite Zoho y sus consultores disponen de un plugin propio para los documentos de requisitos. Cómo se prueban hoy los cambios del plugin está por confirmar.",
-      "implementacion": "El plugin es lo que se examina y la guía de Anthropic aporta el método. De cada proyecto se guardan la transcripción de partida, los documentos aprobados y lo que se corrigió después. Los consultores escriben la rúbrica: requisitos olvidados, requisitos inventados y funciones dadas por viables que no lo eran, con más peso para lo que sale caro corregir. Claude puntúa y una persona revisa una muestra. Cada corrección de un consultor se añade como caso nuevo y algunos proyectos se reservan para no ajustar las skills solo al examen. Límites: cada pasada completa gasta uso y hace falta permiso para usar material de clientes. Por confirmar: cuántos proyectos conservan todo el recorrido.",
-      "conectores": [],
-      "referencia": null,
-      "primerPaso": "Escribir dos transcripciones ficticias con diez requisitos, dos contradicciones y una petición inviable en cada una. Pasar el plugin tres veces y comparar con la lista correcta hecha por un consultor.",
-      "esfuerzo": "medio",
-      "impacto": "Mejoras del plugin sin empeorar lo que ya funcionaba y menos requisitos corregidos tarde; por validar.",
-      "estado": "idea",
-      "origen": "ideador-v2",
-      "tags": [
-        "skills",
-        "evaluacion",
-        "requisitos"
-      ],
-      "validacion": {
-        "validador": "Validador de Sagitaz",
-        "fecha": null,
-        "conforme": null,
-        "notas": ""
-      }
-    },
-    {
       "id": "2026-12-04-caso-funciones-crm-heredado",
       "titulo": "Entender las funciones de un CRM de Zoho heredado antes de tocarlo",
       "resumen": "Cuando un cliente llega con un CRM ya personalizado, Claude Code lee sus funciones, explica qué hace cada una y qué campos usa, y prepara un inventario. Así se sabe qué puede romperse antes de cambiar algo.",
@@ -571,6 +495,44 @@
       }
     },
     {
+      "id": "2026-11-24-caso-mcp-whatsapp-clientes",
+      "titulo": "Servidor MCP de Woztell para que sus clientes gestionen WhatsApp desde Claude",
+      "resumen": "Woztell ofrece a sus clientes un conector propio con skills de buenas prácticas: redactar plantillas, preparar un envío o revisar una automatización. Antes de enviar nada, el servidor pide confirmación.",
+      "fecha": "2026-11-24",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-11-24-skills-sobre-mcp"
+      ],
+      "procesoActual": "Woztell es proveedor oficial de la API de WhatsApp Business y vende chatbots, automatizaciones y soluciones de atención y venta, en proyectos o paquetes cerrados. No consta que tenga hoy un conector para Claude.",
+      "implementacion": "El servidor expone acciones sobre la API de WhatsApp. Con Skills over MCP (beta) añade skills, por ejemplo cómo escribir una plantilla, que se actualizan sin que el cliente instale nada. Con elicitation, se detiene y muestra destinatarios y coste antes de un envío; con tasks, un envío largo sigue en segundo plano. En Team, un administrador debe activar las skills; en Enterprise aún no están, y tasks y elicitation se están desplegando. El MCP oficial de Meta es para desarrollo y pruebas, no para envíos a escala, y otros proveedores, como Wati, ya tienen el suyo: el valor estaría en las skills y la confirmación. Por confirmar: alojamiento, permisos y demanda. El conector hoy no está activo.",
+      "conectores": [
+        "woztell"
+      ],
+      "referencia": {
+        "empresa": "Shopify",
+        "descripcion": "Publica skills en su servidor MCP para que Claude ayude a diseñar y actualizar la tienda de un comerciante de principio a fin.",
+        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+      },
+      "primerPaso": "Con un número de prueba y contactos ficticios, montar un servidor con una herramienta de plantillas, una skill de redacción y una confirmación previa al envío. Enseñarlo a dos personas del equipo.",
+      "esfuerzo": "alto",
+      "impacto": "Un producto nuevo para los clientes de Woztell que ya usan Claude, con control antes de cada envío; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "mcp",
+        "whatsapp",
+        "producto"
+      ],
+      "validacion": {
+        "validador": "Validador de Woztell",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
+    {
       "id": "2026-11-20-caso-extraer-datos-programa-antiguo",
       "titulo": "Sacar datos de un programa de escritorio antiguo que no permite exportar",
       "resumen": "Cuando el cliente viene de un programa sin API ni exportación útil, Claude recorre sus pantallas, copia los registros a una tabla y deja marcados los dudosos, listos para preparar la migración a Zoho.",
@@ -627,6 +589,44 @@
       ],
       "validacion": {
         "validador": "Validador de Woztell",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
+    {
+      "id": "2026-11-10-caso-panel-cobros-en-vivo",
+      "titulo": "Panel de facturación y cobros que cada empresa consulta sin entrar en Zoho Books",
+      "resumen": "Finanzas crea con Claude Data un panel por empresa con lo facturado, lo cobrado y lo vencido, y lo comparte en vivo con quien la dirige. Esa persona ve cifras recientes sin acceso a Zoho Books y sin pedir un informe.",
+      "fecha": "2026-11-10",
+      "empresas": [
+        "finanzas"
+      ],
+      "novedadIds": [
+        "2026-11-10-sheets-whiteboards-data"
+      ],
+      "procesoActual": "Finanzas lleva la contabilidad de todo el grupo, incluidas facturación y cobros, con Zoho Books y Excel. Cómo y cada cuánto informa hoy a cada empresa está por confirmar.",
+      "implementacion": "Claude Data crea el panel con las facturas y los pagos que lee el conector de Zoho Books. Con «live sharing» (beta), los compañeros ven los resultados con la conexión de Finanzas, limitados a las consultas aprobadas, aunque no tengan acceso al origen. Las consultas certificadas (beta) fijan una única definición de «vencido» o «cobrado»; por defecto, solo un propietario puede certificarlas. Se actualiza al abrirlo, no por horario. Conviene un panel por empresa: quien lo recibe ve todo lo que muestra. Por confirmar: que Claude Data funcione bien con Zoho Books (la ayuda admite otras apps conectadas, pero no cita Zoho) y que los destinatarios estén en la misma organización de Claude.",
+      "conectores": [
+        "zoho"
+      ],
+      "referencia": {
+        "empresa": "Anthropic",
+        "descripcion": "Los analistas de su equipo de finanzas y estrategia crean con Claude paneles interactivos de previsión sin escribir SQL ni depender de ingeniería.",
+        "url": "https://claude.com/blog/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers"
+      },
+      "primerPaso": "Crear una organización de prueba en Zoho Books con unas 20 facturas ficticias, montar un panel con tres cifras y compartirlo en vivo con una persona sin acceso a Books. Comprobar que las cifras cuadran y que no ve nada más.",
+      "esfuerzo": "medio",
+      "impacto": "Menos informes a petición y una sola versión de las cifras de cobro para cada empresa; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "claude-data",
+        "cobros",
+        "paneles"
+      ],
+      "validacion": {
+        "validador": "Validador de Finanzas",
         "fecha": null,
         "conforme": null,
         "notas": ""

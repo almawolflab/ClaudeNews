@@ -107,7 +107,7 @@ Lanza un **subagente independiente** con la herramienta Agent. Pásale **solo**:
 
 Los casos van en `data/casos.json`, no en `data/items.json`. **Tú no los escribes**: los propone el ideador y los filtra su juez.
 
-**Cuándo:** solo si hoy ha quedado algún ítem aprobado. Haz antes el paso 7 y los puntos 2 y 3 del paso 8 (rama, e ítems ya escritos en `data/items.json`), para que el ideador lea la edición completa. Repite lo siguiente por cada edición en la que caiga un ítem de hoy:
+**Cuándo:** solo si hoy ha quedado algún ítem aprobado. Haz antes el paso 7 y los puntos 2 y 3 del paso 8 (rama, e ítems ya escritos en `data/items.json`), para que el ideador lea la edición completa. Trabaja **solo con la edición en curso**, la que contiene la fecha de hoy. Las anteriores están cerradas: sus casos no se crean, ni se refuerzan, ni se retiran. Si ningún ítem de hoy cae en la edición en curso, no lances al ideador.
 
 1. **Ideador:** lanza un subagente independiente con la herramienta Agent y `model: "opus"`. Dile solo que lea y siga `agents/ideador.md`, y la edición (`id`, `desde`, `hasta`). Si tu instrucción inicial trae un bloque `<contexto_privado>`, pásaselo entero. No le sugieras ideas ni cuántos casos esperas. Si devuelve cero propuestas, pasa al punto 4.
 2. **Juez de casos:** lanza **otro** subagente, también con `model: "opus"`. Dile que lea y siga `agents/juez-casos.md` y pásale solo la lista `propuestas`, sin las descartadas ni ningún razonamiento. Pásale también el bloque `<contexto_privado>`, si lo hay. Solo lo reciben el ideador y este juez, y nada de ese bloque puede aparecer literal en archivos, commits, PR ni en el informe.

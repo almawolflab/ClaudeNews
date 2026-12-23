@@ -41,6 +41,8 @@ Una idea ya rechazada solo se vuelve a proponer si una novedad **posterior** res
 
 ## 3 · Los casos que ya existen
 
+**Solo la edición en curso.** Los casos de meses anteriores están cerrados: no los refuerces, no los retires y no les cambies la fecha. Si una novedad de ahora los afecta, dilo como `aviso`. Si de ella sale una idea distinta, propón un caso nuevo en esta edición.
+
 Revisa los casos de la edición a la luz de las novedades nuevas:
 
 - **Reforzar:** una novedad nueva mejora el caso → propón el caso actualizado, con el mismo `id` y la novedad añadida a `novedadIds`.
@@ -53,6 +55,7 @@ Sigue `templates/caso.schema.json` (ejemplo en `templates/examples/caso-v2.json`
 
 - `fecha`: la de su novedad base más reciente. `id`: `AAAA-MM-DD-caso-slug` con esa fecha.
 - `novedadIds`: todas las que sostienen la idea, y solo esas. Al menos una es de esta edición.
+- Al reforzar, el `id` no cambia y la `fecha` sigue siendo del mismo mes que el `id`.
 - `titulo` (≤ 140) y `resumen` (≤ 400): qué se haría y para qué, en lenguaje llano.
 - `procesoActual` (≤ 500): qué hace la empresa, según `agents/empresas.md`. No inventes cómo trabaja por dentro; lo que no sepas va en `implementacion` como «por confirmar».
 - `implementacion` (≤ 700): qué aporta cada novedad y cómo se montaría, solo con funciones que diga su fuente.

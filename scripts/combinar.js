@@ -84,11 +84,24 @@ function combinarEdiciones(oursTxt, theirsTxt) {
   return { texto: JSON.stringify(res, null, 2) + '\n', resumen: res.ediciones.map((e) => e.id).join(', ') };
 }
 
+/** Ids de casos retirados en cualquiera de las dos ramas (agents/estado/casos-evaluados.json). */
+function casosRetirados() {
+  const ids = new Set();
+  for (const ref of ['HEAD', 'MERGE_HEAD']) {
+    try {
+      const { ideas } = JSON.parse(git('show', `${ref}:agents/estado/casos-evaluados.json`));
+      for (const i of ideas) if (i.accion === 'retirar' && i.veredicto === 'aprobado') ids.add(i.id);
+    } catch { /* la rama no tiene el registro */ }
+  }
+  return ids;
+}
+
 function combinarCasos(oursTxt, theirsTxt) {
   const a = JSON.parse(oursTxt);
   const b = JSON.parse(theirsTxt);
   const porId = new Map(a.casos.map((c) => [c.id, c]));
   for (const c of b.casos) porId.set(c.id, c); // gana la otra rama (correcciones y validaciones)
+  for (const id of casosRetirados()) porId.delete(id); // un caso retirado no vuelve al unir
   const casos = [...porId.values()].sort((x, y) => y.fecha.localeCompare(x.fecha) || x.id.localeCompare(y.id));
   const res = {
     actualizado: maxDate(a.actualizado, b.actualizado),
