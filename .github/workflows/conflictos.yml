@@ -1,0 +1,54 @@
+# Cuando cambia main, resuelve los conflictos de datos de la PR del explorador que siga abierta.
+name: Resolver conflictos de la PR del explorador
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: pr-explorador
+
+jobs:
+  conflictos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Unir main si hay conflicto
+        run: |
+          set -euo pipefail
+          di() { echo "$1" | tee -a "$GITHUB_STEP_SUMMARY"; }
+          pr=$(gh pr list --label explorador --state open --json number,headRefName,isCrossRepository \
+            --jq 'map(select(.isCrossRepository | not)) | first // empty')
+          [ -n "$pr" ] || { di "No hay ninguna PR del explorador abierta."; exit 0; }
+          n=$(jq -r .number <<<"$pr"); rama=$(jq -r .headRefName <<<"$pr")
+          git fetch -q origin "$rama"
+
+          # Solo PR de datos: no se ejecuta código que venga en la rama.
+          otros=$(git diff --name-only "origin/main...origin/$rama" | grep -vE '^(data|agents/estado)/[A-Za-z0-9_-]+\.json$' || true)
+          [ -z "$otros" ] || { di "PR $n: toca otros archivos. Sus conflictos se resuelven a mano."; exit 0; }
+
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -q -B resolver "origin/$rama"
+          if git merge -q --no-commit --no-ff origin/main; then di "PR $n: sin conflictos."; exit 0; fi
+
+          if node scripts/combinar.js && git commit -q --no-edit && node scripts/validate.js --offline; then
+            git push -q origin "resolver:$rama"
+            gh pr comment "$n" --body "🔧 \`main\` ha cambiado y había un conflicto. Lo he resuelto uniendo los datos de los dos lados; la validación da 0 errores."
+            di "PR $n: conflicto resuelto."
+          else
+            gh pr comment "$n" --body "⚠️ \`main\` ha cambiado y hay un conflicto que no sé resolver solo. No he tocado la rama."
+            echo "::error::PR $n: conflicto sin resolver"; exit 1
+          fi

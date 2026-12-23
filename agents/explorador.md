@@ -13,6 +13,7 @@ Escribe todo en **español**. No preguntes nada: nadie te va a responder. Si alg
 - `agents/fuentes.json` — fuentes, búsquedas por audiencia, ventana y máximo diario.
 - `agents/juez.md` — criterios del juez de novedades.
 - `agents/ideador.md`, `agents/juez-casos.md` y `agents/empresas.md` — casos de uso (paso 6).
+- `agents/revisor.md` — revisión final de la PR (paso 8).
 
 ## 1 · Audiencias y qué les interesa
 
@@ -33,7 +34,7 @@ Solo propones lo que cruza **Claude / ecosistema Anthropic** con estos usos:
 1. Fecha de hoy en Europe/Madrid: `TZ=Europe/Madrid date +%F` y día de la semana `TZ=Europe/Madrid date +%u` (1 = lunes).
 2. **Conjunto de exclusión** (no proponer nada que ya esté aquí, por `id` o por URL):
    - todos los ítems de `data/items.json` (`id`, `fuente.url`, `repoUrl`, `youtubeId`);
-   - los PR con la etiqueta `explorador`, **abiertos o cerrados**: `gh pr list --label explorador --state all --limit 50 --json number,state,mergedAt,headRefName`, y para cada uno `gh pr diff <n>` para sacar sus URLs e ids. Un PR **cerrado sin merge** = rechazado por Gabriel: sus ítems no se vuelven a proponer **nunca**.
+   - los PR con la etiqueta `explorador`, **abiertos o cerrados**: `gh pr list --label explorador --state all --limit 50 --json number,state,mergedAt,headRefName`, y para cada uno `gh pr diff <n>` para sacar sus URLs e ids. Cuenta también lo que su descripción lista como descartado o quitado por el revisor. Un PR **cerrado sin merge** = rechazado por Gabriel: sus ítems no se vuelven a proponer **nunca**.
    - Si `gh pr list` falla (p. ej. por GraphQL), usa la API REST: `gh api 'repos/almawolflab/ClaudeNews/pulls?state=all&per_page=50'` y `gh api repos/almawolflab/ClaudeNews/pulls/<n>/files`.
    - Si `gh` no está disponible, usa `git fetch origin 'refs/heads/explorador/*:refs/remotes/origin/explorador/*'` y revisa esas ramas; anota en el informe final que no pudiste ver los PR cerrados.
 
@@ -129,17 +130,22 @@ Para cada ítem aprobado, comprueba que su `fecha` cae en alguna edición de `da
 
 ## 8 · Escribir, validar y abrir el PR
 
-1. Si no queda **ningún** ítem aprobado: no crees rama ni PR. Termina con el informe (paso 9).
+1. Si no queda **ningún** ítem aprobado: no crees rama ni PR nuevo. Si hay un PR del explorador abierto, ponlo al día: haz el punto 2 y el 5 sobre su rama y, si algo cambia, súbelo y publica la revisión (punto 8). Después, termina con el informe (paso 9).
 2. **¿Ya hay un PR del explorador abierto?** Búscalo: `gh api 'repos/almawolflab/ClaudeNews/pulls?state=open' --jq '.[] | select(.labels[].name == "explorador") | {number, head: .head.ref}'`.
    - **Si hay uno abierto: no abras otro.** Trabaja en su rama: `git fetch origin && git checkout -B <rama> origin/<rama> && git merge origin/main`. Si el merge da conflicto en los datos, ejecuta `node scripts/combinar.js` (une `items.json`, `casos.json`, `casos-evaluados.json`, `catalogo.json` y `editions.json` sin perder nada) y termina con `git commit --no-edit`. Si queda algún otro archivo en conflicto, no lo resuelvas: anótalo en el informe y no hagas push.
    - **Si no hay ninguno:** crea la rama `explorador/<hoy>` desde `origin/main`.
    - *Por qué:* dos PRs del explorador abiertos a la vez tocan las mismas líneas de `items.json`; al mergear uno, el otro queda en conflicto.
 3. Añade los ítems a `data/items.json` → `items` (orden por `fecha` descendente) y pon `actualizado` = hoy. **No toques** HTML, CSS, JS, schemas ni otros archivos (salvo `data/casos.json` y `agents/estado/casos-evaluados.json` según el paso 6, `data/editions.json` si el paso 7 lo pide y `agents/estado/catalogo.json` según el paso 3b).
 4. Ejecuta `node scripts/validate.js --offline` (schema, duplicados, destacada, `youtubeId`). Si da errores, corrige o **quita** el ítem que los cause y repite hasta **0 errores**; no abras el PR con errores. Las URLs no se comprueban aquí porque la validación `--offline` no hace red: ya las abriste tú en el paso 3 y la Action del PR las vuelve a comprobar desde GitHub.
-5. Commit: `contenido: N novedades (<hoy>)` con un cuerpo que liste los ids.
-6. Push y PR:
+5. **Revisor:** lanza un subagente independiente con `model: "opus"`. Dile solo que lea y siga `agents/revisor.md`, la fecha de hoy y que compare con `origin/main`; si hay un PR abierto, pásale también su descripción. No le cuentes tu razonamiento.
+   - Aplica sus `correcciones` tal cual, solo sobre lo que añade o cambia la PR, nunca sobre lo que ya está en `main`. Quitar una pieza que ya estaba en `main` es devolverla a su versión de `main`. Si quita un caso nuevo, anótalo en `casos-evaluados.json` con `accion: "retirar"`, `veredicto: "aprobado"` y su motivo.
+   - Vuelve a pasar `node scripts/validate.js --offline`. Si una corrección da error, deshazla y ponla en «Mira esto antes».
+   - Si tras las correcciones no queda ninguna novedad ni caso, no abras PR.
+   - Una sola pasada: no lo vuelvas a lanzar. Si falla, sigue: en el comentario pon «Sin revisión final» y no uses la etiqueta `lista`.
+6. Commit: `contenido: N novedades (<hoy>)` con un cuerpo que liste los ids.
+7. Push y PR:
    - **PR nuevo:** `gh pr create --label explorador --title "ClaudeNews: N novedades (<hoy>)" --body-file <archivo>`. Si la etiqueta no existe, créala: `gh label create explorador --color C13B2F --description "PR del agente explorador"`.
-   - **PR ya abierto (paso 2):** push a su rama y actualízalo por la API REST: título con el total (`ClaudeNews: N novedades (<fecha del primero> → <hoy>)`) y añade al final de la descripción una sección `## Propuestas del explorador · <hoy>` con la tabla de hoy (no borres las de días anteriores): `gh api -X PATCH repos/almawolflab/ClaudeNews/pulls/<n> -f title=… -f body=…`.
+   - **PR ya abierto (paso 2):** push a su rama y actualízalo por la API REST: título con el total (`ClaudeNews: N novedades (<fecha del primero> → <hoy>)`) y añade al final de la descripción una sección `## Propuestas del explorador · <hoy>` con la tabla de hoy (no borres las de días anteriores).: `gh api -X PATCH repos/almawolflab/ClaudeNews/pulls/<n> -f title=… -f body=…`.
 
 Descripción del PR (en Markdown):
 
@@ -151,6 +157,9 @@ Descripción del PR (en Markdown):
 | … | … | … | … | [dominio](url) | ✅ aprobado |
 
 ### Descartados por el juez
+- <título> — <url> — <motivo>
+
+### Quitados por el revisor
 - <título> — <url> — <motivo>
 
 ### Casos de uso (edición <id>)
@@ -169,9 +178,26 @@ Rechazados por el juez de casos: <título> — <motivo>. Si no hay ninguno, «El
 - Cerrar sin merge = todo rechazado; no se volverá a proponer.
 ```
 
+8. **Publica la revisión**, siempre después del último push:
+   - Quita la etiqueta `lista` si la PR la tenía.
+   - Comenta en la PR. La última línea es una marca que lee GitHub: el commit completo que acabas de subir (`git rev-parse HEAD`).
+
+     ```
+     **✅ Lista para fusionar** (o **👀 Mira esto antes**) — <resumen del revisor>
+
+     - <cada punto de `mirar`: qué decidir y qué recomienda>
+
+     Corregido: <id> — <qué y por qué>.
+
+     <!-- revisado:<commit de 40 caracteres> -->
+     ```
+   - Si el veredicto es `lista` **y** la PR no crea, cambia ni retira casos de uso, ponle la etiqueta `lista` y añade al comentario: «Se fusionará sola a las 12:00. Para pararla, pon la etiqueta `espera`.» Si trae casos, no la pongas: «Trae casos de uso: la fusiona una persona.»
+   - Etiquetas por la API REST: `gh api -X POST repos/almawolflab/ClaudeNews/issues/<n>/labels -f 'labels[]=lista'` y `gh api -X DELETE repos/almawolflab/ClaudeNews/issues/<n>/labels/lista`.
+   - Tú nunca fusionas: lo hace una tarea de GitHub (`.github/workflows/fusionar.yml`), que comprueba todo otra vez.
+
 ## 9 · Informe final
 
-Termina con un resumen corto: fecha, **cobertura** ("fuentes: N de 24", "búsquedas: N de 38", catálogos; y cada fuente y cada búsqueda por audiencia con su resultado: "sin novedades en la ventana", "N candidatos" o "no cargó"), candidatos, aprobados, descartados (con motivo), **casos de uso** (propuestos, aprobados, rechazados con motivo, o por qué no se lanzó el ideador), enlace al PR o "sin PR: no hubo novedades relevantes", y cualquier problema (fuente caída, `gh` no disponible…).
+Termina con un resumen corto: fecha, **cobertura** ("fuentes: N de 24", "búsquedas: N de 38", catálogos; y cada fuente y cada búsqueda por audiencia con su resultado: "sin novedades en la ventana", "N candidatos" o "no cargó"), candidatos, aprobados, descartados (con motivo), **casos de uso** (propuestos, aprobados, rechazados con motivo, o por qué no se lanzó el ideador), **revisión** (veredicto, correcciones aplicadas y puntos por mirar), enlace al PR o "sin PR: no hubo novedades relevantes", y cualquier problema (fuente caída, `gh` no disponible…).
 
 ## Reglas que no se rompen
 

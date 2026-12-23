@@ -45,7 +45,7 @@
     {
       "id": "2026-12-22-curso-construir-servidor-mcp",
       "tipo": "docs",
-      "empresas": ["sagitaz"],
+      "empresas": ["woztell"],
       "titulo": "Curso de Claude Academy: construir un servidor MCP",
       "resumen": "Curso gratuito de 13 lecciones (unas 2,5 h) y cuestionario final de 15 minutos. Enseña a crear un servidor MCP: crear y probar herramientas, añadirlo a Claude Code, escribir descripciones y errores útiles, distinguir herramientas, recursos y prompts, y publicarlo con URL e inicio de sesión. Requiere leer Python y haber usado una API HTTP.",
       "fecha": "2026-12-22",
@@ -54,7 +54,7 @@
       "tags": ["formacion", "mcp"],
       "featured": false,
       "estado": "aprobado",
-      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-22", "notas": "Sagitaz: crear o entender servidores MCP como el de Zoho."}
+      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-22", "notas": "Por qué encaja: enseña a construir un servidor MCP, que es la base del caso de Woztell para que sus clientes gestionen WhatsApp desde Claude. Empresa cambiada por revisión humana; es un curso técnico."}
     },
     {
       "id": "2026-12-22-tutorial-ejemplos-en-prompt",
