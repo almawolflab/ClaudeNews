@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "ideas": [
+    {
+      "fecha": "2026-12-24",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-respuestas-plazos-postcuanticos",
+      "accion": "nuevo",
+      "titulo": "Tener lista la respuesta cuando un cliente pregunta por los plazos de cifrado post-cuántico",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Se sostiene igual sin la guía, que solo aporta una frase sobre pedir plazos a proveedores."
+    },
+    {
+      "fecha": "2026-12-24",
+      "edicion": "2026-12",
+      "id": "2026-12-18-caso-primera-reunion-inventario-cripto",
+      "accion": "nuevo",
+      "titulo": "Primera reunión de venta con un inventario sencillo de dónde usa cifrado el posible cliente",
+      "empresas": [
+        "valnatir"
+      ],
+      "novedadIds": [
+        "2026-12-18-guia-siete-proyectos-seguridad"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Diez preguntas en una reunión no dan un inventario útil y Claude solo resumiría unas notas."
+    },
+    {
+      "fecha": "2026-12-24",
+      "edicion": "2026-12",
+      "id": "2026-12-17-caso-simulador-coste-whatsapp",
+      "accion": "nuevo",
+      "titulo": "Simulador del coste mensual de WhatsApp para decidir con el cliente cómo será su chatbot",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-17-claude-sheets-disponible"
+      ],
+      "veredicto": "aprobado",
+      "motivo": "Los deslizadores son lo que añade la novedad y el cobro de mensajes de servicio hace que el diseño del bot cambie la factura."
+    },
+    {
+      "fecha": "2026-12-24",
+      "edicion": "2026-12",
+      "id": "2026-12-16-caso-cambios-cliente-documento-requisitos",
+      "accion": "nuevo",
+      "titulo": "Revisar en Word los cambios del cliente sobre el documento de requisitos y ver cuáles alteran el alcance",
+      "empresas": [
+        "sagitaz"
+      ],
+      "novedadIds": [
+        "2026-12-16-claude-word-cambios-rastreados"
+      ],
+      "veredicto": "rechazado",
+      "motivo": "Lo valioso no depende de la novedad y la ayuda pide usar el complemento solo con documentos de confianza, no con archivos de la otra parte."
+    },
     {
       "fecha": "2026-12-23",
       "edicion": "2026-12",
