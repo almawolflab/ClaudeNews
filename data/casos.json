@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "conectoresActivos": [
     "zoho"
   ],
@@ -99,6 +99,38 @@
         "claude-motion",
         "campanas",
         "video"
+      ],
+      "validacion": {
+        "validador": "Validador de Woztell",
+        "fecha": null,
+        "conforme": null,
+        "notas": ""
+      }
+    },
+    {
+      "id": "2026-12-17-caso-simulador-coste-whatsapp",
+      "titulo": "Simulador del coste mensual de WhatsApp para decidir con el cliente cómo será su chatbot",
+      "resumen": "Antes de cerrar un proyecto, Woztell mueve con el cliente unos deslizadores (contactos, mensajes por conversación, campañas, países) y ve cuánto pagaría a Meta. Así se comparan dos diseños del chatbot también por su coste de uso.",
+      "fecha": "2026-12-17",
+      "empresas": [
+        "woztell"
+      ],
+      "novedadIds": [
+        "2026-12-17-claude-sheets-disponible"
+      ],
+      "procesoActual": "Woztell crea chatbots, automatizaciones y campañas sobre la API de WhatsApp Business, en proyectos o paquetes cerrados. Cómo estima hoy el coste de los mensajes para cada cliente está por confirmar.",
+      "implementacion": "Claude Sheets crea el modelo con fórmulas, prueba escenarios con deslizadores y permite seguir cada cifra hasta su fórmula. Meta cobra por mensaje entregado según categoría y país y, desde octubre de 2026, también los mensajes de servicio que pasan de 1.000 al mes por número: cuánto escribe el bot ya afecta al coste. No cobra los de la ventana gratuita que abren los anuncios que llevan a WhatsApp: van aparte. Las tarifas se copian de la tabla oficial, con su fecha, y se revisan cada trimestre: Claude no debe ponerlas de memoria. Woztell mueve los deslizadores en la reunión; con un enlace, el cliente solo puede ver la hoja y necesita cuenta de Claude. Por confirmar: si se conservan en .xlsx.",
+      "conectores": [],
+      "referencia": null,
+      "primerPaso": "Con un comercio ficticio, comparar un bot de cuatro respuestas por conversación y otro de nueve, con 3.000 conversaciones al mes. Usar las tarifas publicadas por Meta y comprobar tres resultados a mano, incluido el tramo gratuito.",
+      "esfuerzo": "bajo",
+      "impacto": "Menos sorpresas en la factura de mensajes y diseños elegidos también por su coste; por validar.",
+      "estado": "idea",
+      "origen": "ideador-v2",
+      "tags": [
+        "claude-sheets",
+        "whatsapp",
+        "propuestas"
       ],
       "validacion": {
         "validador": "Validador de Woztell",

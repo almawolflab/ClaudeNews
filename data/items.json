@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "items": [
     {
       "id": "2026-12-23-tutorial-esfuerzo-claude-code",
@@ -69,6 +69,19 @@
       "featured": false,
       "estado": "aprobado",
       "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-22", "notas": "Transversal: mejora el uso diario de Claude por cualquier persona del grupo."}
+    },
+    {
+      "id": "2026-12-21-claude-code-advisor-se-desactiva",
+      "tipo": "novedad",
+      "empresas": ["valnatir"],
+      "titulo": "La función experimental advisor de Claude Code se desactiva por defecto el 5 de enero de 2027",
+      "resumen": "Desde el 5-01-2027 advisor (segunda opinión de otro modelo) queda desactivado en la CLI de Claude Code, Desktop y VS Code en planes Individual, Team, Enterprise y API; excepto Enterprise en AWS Marketplace. Por ahora se reactiva con una variable de entorno y cuenta para los límites del plan o se factura. Alternativa: pedir un subagente con otro modelo.",
+      "fecha": "2026-12-21",
+      "fuente": {"url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default", "nombre": "Claude · Changelog", "oficial": true},
+      "tags": ["claude-code", "deprecacion"],
+      "featured": false,
+      "estado": "aprobado",
+      "validacion": {"juez": "juez-llm-v1", "fecha": "2026-12-24", "notas": "Valnatir: usa Claude Code para desarrollar software; la función se apaga el 5-01-2027."}
     },
     {
       "id": "2026-12-21-claude-opus-sonnet-5-6",
